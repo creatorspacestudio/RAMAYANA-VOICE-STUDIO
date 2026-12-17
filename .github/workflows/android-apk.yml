@@ -1,3 +1,4 @@
+
 name: Build Android APK
 
 on:
@@ -13,8 +14,10 @@ permissions:
 jobs:
   build:
     runs-on: ubuntu-latest
+
     steps:
-      - uses: actions/checkout@v4
+      - name: Checkout repository
+        uses: actions/checkout@v4
 
       - name: Extract project ZIP
         run: |
@@ -27,35 +30,66 @@ jobs:
           test -n "$PROJECT_FILE"
           echo "PROJECT_DIR=$(dirname "$PROJECT_FILE")" >> "$GITHUB_ENV"
 
-      - uses: actions/setup-java@v4
+      - name: Setup Java
+        uses: actions/setup-java@v4
         with:
           distribution: temurin
           java-version: '17'
 
-      - uses: subosito/flutter-action@v2
+      - name: Setup Flutter
+        uses: subosito/flutter-action@v2
         with:
           channel: stable
           cache: true
 
-      - name: Prepare Android
+      - name: Prepare Android and configure SDK 36
         run: |
+          set -e
           cd "$PROJECT_DIR"
+
           if [ ! -d android ]; then
             flutter create --platforms=android --org com.creatorspacestudio .
           fi
 
-      - name: Get dependencies
+          python3 - <<'PY'
+          from pathlib import Path
+
+          p = Path("android/app/build.gradle.kts")
+          if p.exists():
+              s = p.read_text()
+              s = s.replace(
+                  "compileSdk = flutter.compileSdkVersion",
+                  "compileSdk = 36"
+              )
+              p.write_text(s)
+          else:
+              p = Path("android/app/build.gradle")
+              if not p.exists():
+                  raise SystemExit("Android Gradle file not found")
+              s = p.read_text()
+              s = s.replace(
+                  "compileSdkVersion flutter.compileSdkVersion",
+                  "compileSdkVersion 36"
+              )
+              p.write_text(s)
+
+          print("Android compile SDK configured.")
+          PY
+
+      - name: Install dependencies
         run: |
           cd "$PROJECT_DIR"
           flutter pub get
 
-      - name: Build APK
+      - name: Build Release APK
         run: |
           cd "$PROJECT_DIR"
           flutter build apk --release
 
-      - uses: actions/upload-artifact@v4
+      - name: Upload APK
+        uses: actions/upload-artifact@v4
         with:
           name: ramayana-voice-studio-apk
           path: ${{ env.PROJECT_DIR }}/build/app/outputs/flutter-apk/app-release.apk
+          if-no-files-found: error
           
