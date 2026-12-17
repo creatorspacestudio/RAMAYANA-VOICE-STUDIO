@@ -1,34 +1,23 @@
 
-name: Build Offline Android APK
+name: RAMAYANA VOICE STUDIO APK
 
 on:
-  workflow_dispatch:
   push:
-    paths:
-      - '**.zip'
-      - '.github/workflows/android-apk.yml'
+    branches:
+      - main
+  workflow_dispatch:
 
 permissions:
   contents: read
 
 jobs:
   build:
+    name: Build Android APK
     runs-on: ubuntu-latest
 
     steps:
-      - name: Checkout
+      - name: Checkout Repository
         uses: actions/checkout@v4
-
-      - name: Extract Offline Flutter Project
-        run: |
-          set -e
-          ZIP_FILE="$(find . -maxdepth 1 -type f -name 'RAMAYANA_VOICE_STUDIO_FINAL_SOURCE.zip' -print -quit)"
-          test -n "$ZIP_FILE"
-          mkdir -p extracted
-          unzip -q "$ZIP_FILE" -d extracted
-          PROJECT_FILE="$(find extracted -name pubspec.yaml -print -quit)"
-          test -n "$PROJECT_FILE"
-          echo "PROJECT_DIR=$(dirname "$PROJECT_FILE")" >> "$GITHUB_ENV"
 
       - name: Setup Java
         uses: actions/setup-java@v4
@@ -42,33 +31,31 @@ jobs:
           channel: stable
           cache: true
 
-      - name: Generate Android Platform
+      - name: Check Flutter Project
         run: |
-          set -e
-          cd "$PROJECT_DIR"
+          test -f pubspec.yaml
+          test -f lib/main.dart
+          echo "Flutter source found."
+
+      - name: Install Flutter Dependencies
+        run: flutter pub get
+
+      - name: Generate Android Project Files
+        run: |
+          rm -rf android
           flutter create --platforms=android --org com.creatorspacestudio .
-
-      - name: Configure Android Permissions
+          
+      - name: Add Recording Permission
         run: |
-          set -e
-          MANIFEST="$PROJECT_DIR/android/app/src/main/AndroidManifest.xml"
-          grep -q 'android.permission.RECORD_AUDIO' "$MANIFEST" || \
-            sed -i '/<application/i\    <uses-permission android:name="android.permission.RECORD_AUDIO" />' "$MANIFEST"
-
-      - name: Get Dependencies
-        run: |
-          cd "$PROJECT_DIR"
-          flutter pub get
+          sed -i '/<application/i\    <uses-permission android:name="android.permission.RECORD_AUDIO" />' android/app/src/main/AndroidManifest.xml
 
       - name: Build Release APK
-        run: |
-          cd "$PROJECT_DIR"
-          flutter build apk --release
+        run: flutter build apk --release
 
       - name: Upload APK
         uses: actions/upload-artifact@v4
         with:
-          name: ramayana-voice-studio-offline-apk
-          path: ${{ env.PROJECT_DIR }}/build/app/outputs/flutter-apk/app-release.apk
+          name: RAMAYANA-VOICE-STUDIO-APK
+          path: build/app/outputs/flutter-apk/app-release.apk
           if-no-files-found: error
-          
+          retention-days: 14
