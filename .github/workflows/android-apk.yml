@@ -1,5 +1,5 @@
 
-name: Build Android APK
+name: Build Offline Android APK
 
 on:
   workflow_dispatch:
@@ -19,14 +19,13 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
-      - name: Extract Flutter project
+      - name: Extract Offline Flutter Project
         run: |
           set -e
-          ZIP_FILE="$(find . -maxdepth 1 -type f -name '*.zip' -print -quit)"
+          ZIP_FILE="$(find . -maxdepth 1 -type f -name 'RAMAYANA_VOICE_STUDIO_OFFLINE_SOURCE.zip' -print -quit)"
           test -n "$ZIP_FILE"
-          mkdir extracted
+          mkdir -p extracted
           unzip -q "$ZIP_FILE" -d extracted
-
           PROJECT_FILE="$(find extracted -name pubspec.yaml -print -quit)"
           test -n "$PROJECT_FILE"
           echo "PROJECT_DIR=$(dirname "$PROJECT_FILE")" >> "$GITHUB_ENV"
@@ -43,71 +42,25 @@ jobs:
           channel: stable
           cache: true
 
-      - name: Prepare Android
+      - name: Generate Android Platform
         run: |
           set -e
           cd "$PROJECT_DIR"
-          if [ ! -d android ]; then
-            flutter create --platforms=android --org com.creatorspacestudio .
-          fi
+          flutter create --platforms=android --org com.creatorspacestudio .
 
-      - name: Get dependencies
+      - name: Configure Android Permissions
+        run: |
+          set -e
+          MANIFEST="$PROJECT_DIR/android/app/src/main/AndroidManifest.xml"
+          grep -q 'android.permission.RECORD_AUDIO' "$MANIFEST" || \
+            sed -i '/<application/i\    <uses-permission android:name="android.permission.RECORD_AUDIO" />' "$MANIFEST"
+
+      - name: Get Dependencies
         run: |
           cd "$PROJECT_DIR"
           flutter pub get
 
-      - name: Force compile SDK 36 in app and plugins
-        run: |
-          python3 - <<'PY'
-          from pathlib import Path
-          import re
-
-          roots = [
-              Path("extracted"),
-              Path.home() / ".pub-cache" / "hosted" / "pub.dev"
-          ]
-
-          pattern = re.compile(
-              r'^(\s*compileSdk(?:Version)?\s*(?:=\s*)?).*$',
-              re.MULTILINE
-          )
-
-          changed = []
-          for root in roots:
-              if not root.exists():
-                  continue
-
-              for file in root.rglob("*"):
-                  if file.name not in ("build.gradle", "build.gradle.kts"):
-                      continue
-
-                  try:
-                      content = file.read_text()
-                      updated, count = pattern.subn(
-                          lambda m: m.group(1) + "36",
-                          content
-                      )
-                      if count:
-                          file.write_text(updated)
-                          changed.append(str(file))
-                  except (OSError, UnicodeError):
-                      pass
-
-          if not changed:
-              raise SystemExit("No compileSdk settings found")
-
-          for file in changed:
-              print("SDK 36:", file)
-
-          print("Total Gradle files updated:", len(changed))
-          PY
-
-      - name: Verify SDK configuration
-        run: |
-          grep -R -n -E 'compileSdk(Version)?[ =]+36' \
-            "$PROJECT_DIR/android" || true
-
-      - name: Build APK
+      - name: Build Release APK
         run: |
           cd "$PROJECT_DIR"
           flutter build apk --release
@@ -115,7 +68,7 @@ jobs:
       - name: Upload APK
         uses: actions/upload-artifact@v4
         with:
-          name: ramayana-voice-studio-apk
+          name: ramayana-voice-studio-offline-apk
           path: ${{ env.PROJECT_DIR }}/build/app/outputs/flutter-apk/app-release.apk
           if-no-files-found: error
           
