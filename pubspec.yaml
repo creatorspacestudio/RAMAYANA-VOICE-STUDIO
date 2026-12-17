@@ -1,5 +1,5 @@
 name: ramayana_voice_studio
-description: Offline voice recording studio for Ramayana: The Legacy
+description: "Offline voice recording studio for Ramayana: The Legacy"
 publish_to: none
 version: 1.0.0+1
 environment:
