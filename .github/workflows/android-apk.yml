@@ -22,7 +22,7 @@ jobs:
       - name: Extract Offline Flutter Project
         run: |
           set -e
-          ZIP_FILE="$(find . -maxdepth 1 -type f -name 'RAMAYANA_VOICE_STUDIO_OFFLINE_SOURCE.zip' -print -quit)"
+          ZIP_FILE="$(find . -maxdepth 1 -type f -name 'RAMAYANA_VOICE_STUDIO_OFFLINE.zip' -print -quit)"
           test -n "$ZIP_FILE"
           mkdir -p extracted
           unzip -q "$ZIP_FILE" -d extracted
