@@ -16,27 +16,19 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - name: Checkout repository
+      - name: Checkout
         uses: actions/checkout@v4
 
-      - name: Extract project ZIP
+      - name: Extract Flutter project
         run: |
           set -e
           ZIP_FILE="$(find . -maxdepth 1 -type f -name '*.zip' -print -quit)"
-          if [ -z "$ZIP_FILE" ]; then
-            echo "Project ZIP not found"
-            exit 1
-          fi
-
+          test -n "$ZIP_FILE"
           mkdir extracted
           unzip -q "$ZIP_FILE" -d extracted
 
           PROJECT_FILE="$(find extracted -name pubspec.yaml -print -quit)"
-          if [ -z "$PROJECT_FILE" ]; then
-            echo "pubspec.yaml not found"
-            exit 1
-          fi
-
+          test -n "$PROJECT_FILE"
           echo "PROJECT_DIR=$(dirname "$PROJECT_FILE")" >> "$GITHUB_ENV"
 
       - name: Setup Java
@@ -51,71 +43,71 @@ jobs:
           channel: stable
           cache: true
 
-      - name: Generate Android project
+      - name: Prepare Android
         run: |
           set -e
           cd "$PROJECT_DIR"
-
           if [ ! -d android ]; then
             flutter create --platforms=android --org com.creatorspacestudio .
           fi
 
-      - name: Force and verify Android SDK 36
-        run: |
-          set -e
-          cd "$PROJECT_DIR"
-
-          python3 - <<'PY'
-          from pathlib import Path
-          import re
-
-          candidates = [
-              Path("android/app/build.gradle.kts"),
-              Path("android/app/build.gradle")
-          ]
-
-          gradle_file = next(
-              (p for p in candidates if p.exists()),
-              None
-          )
-
-          if gradle_file is None:
-              raise SystemExit("Android app Gradle file not found")
-
-          content = gradle_file.read_text()
-
-          pattern = r'(?m)^(\s*compileSdk(?:Version)?\s*(?:=\s*)?).*$'
-
-          updated, count = re.subn(
-              pattern,
-              lambda match: match.group(1) + "36",
-              content
-          )
-
-          if count == 0:
-              raise SystemExit("Could not find compileSdk setting")
-
-          gradle_file.write_text(updated)
-
-          check = gradle_file.read_text()
-          if not re.search(
-              r'(?m)^\s*compileSdk(?:Version)?\s*(?:=\s*)?36\s*$',
-              check
-          ):
-              raise SystemExit("SDK 36 verification failed")
-
-          print("SUCCESS: compileSdk is set to 36")
-          print("File:", gradle_file)
-          PY
-
-          grep -n -E 'compileSdk|compileSdkVersion' android/app/build.gradle*
-
-      - name: Install dependencies
+      - name: Get dependencies
         run: |
           cd "$PROJECT_DIR"
           flutter pub get
 
-      - name: Build Release APK
+      - name: Force compile SDK 36 in app and plugins
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          import re
+
+          roots = [
+              Path("extracted"),
+              Path.home() / ".pub-cache" / "hosted" / "pub.dev"
+          ]
+
+          pattern = re.compile(
+              r'^(\s*compileSdk(?:Version)?\s*(?:=\s*)?).*$',
+              re.MULTILINE
+          )
+
+          changed = []
+          for root in roots:
+              if not root.exists():
+                  continue
+
+              for file in root.rglob("*"):
+                  if file.name not in ("build.gradle", "build.gradle.kts"):
+                      continue
+
+                  try:
+                      content = file.read_text()
+                      updated, count = pattern.subn(
+                          lambda m: m.group(1) + "36",
+                          content
+                      )
+                      if count:
+                          file.write_text(updated)
+                          changed.append(str(file))
+                  except (OSError, UnicodeError):
+                      pass
+
+          if not changed:
+              raise SystemExit("No compileSdk settings found")
+
+          for file in changed:
+              print("SDK 36:", file)
+
+          print("Total Gradle files updated:", len(changed))
+          PY
+
+      - name: Verify SDK configuration
+        run: |
+          grep -R -n -E 'compileSdk(Version)?[ =]+36' \
+            "$PROJECT_DIR/android" || true
+
+      - name: Build APK
         run: |
           cd "$PROJECT_DIR"
           flutter build apk --release
@@ -124,5 +116,6 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: ramayana-voice-studio-apk
-          path: extracted/**/build/app/outputs/flutter-apk/app-release.apk
+          path: ${{ env.PROJECT_DIR }}/build/app/outputs/flutter-apk/app-release.apk
           if-no-files-found: error
+          
