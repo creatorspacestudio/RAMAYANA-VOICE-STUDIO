@@ -388,6 +388,7 @@ class DialogueCard extends StatelessWidget {
 
 class RecordingPage extends StatefulWidget {
   final Map<String, dynamic> dialogue;
+  final String actor;
   const RecordingPage({super.key, required this.dialogue, required this.actor});
   @override
   State<RecordingPage> createState() => _RecordingPageState();
