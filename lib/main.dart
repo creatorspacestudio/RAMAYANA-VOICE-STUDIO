@@ -216,9 +216,16 @@ class _StudioHomeState extends State<StudioHome> {
     return Scaffold(
       appBar: AppBar(
         titleSpacing: 20,
-        title: const Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-          Text('RAMAYANA', style: TextStyle(letterSpacing: 2.5, fontWeight: FontWeight.w800, fontSize: 16)),
-          Text('VOICE STUDIO  /  OFFLINE', style: TextStyle(color: muted, fontSize: 9, letterSpacing: 2)),
+        title: Row(children: [
+          ClipRRect(
+            borderRadius: BorderRadius.circular(9),
+            child: Image.asset('assets/branding/ramayana_voice_logo.png', width: 38, height: 38, fit: BoxFit.cover),
+          ),
+          const SizedBox(width: 10),
+          const Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+            Text('RAMAYANA', style: TextStyle(letterSpacing: 2.5, fontWeight: FontWeight.w800, fontSize: 16)),
+            Text('VOICE STUDIO  /  OFFLINE', style: TextStyle(color: muted, fontSize: 9, letterSpacing: 2)),
+          ]),
         ]),
         actions: [
           IconButton(tooltip: 'Actor profile', onPressed: _openActorDialog, icon: const Icon(Icons.person_outline)),

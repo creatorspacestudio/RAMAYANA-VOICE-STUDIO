@@ -30,31 +30,52 @@ jobs:
           channel: stable
           cache: true
 
+      - name: Install Android SDK 36
+        uses: android-actions/setup-android@v3
+      - name: Install Android API 36 platform
+        run: sdkmanager "platforms;android-36" "build-tools;36.0.0"
+
       - name: Generate Android platform files
         run: flutter create --platforms=android --org com.creatorspacestudio --project-name ramayana_voice_studio .
 
-      - name: Configure Android permissions and minimum SDK
+      - name: Force Android compileSdk 36 and microphone permission
         shell: bash
         run: |
-          python3 - <<'PY'
+          python3 - <<'PYCODE'
           from pathlib import Path
+          import re
           manifest = Path("android/app/src/main/AndroidManifest.xml")
           text = manifest.read_text()
           permission = '<uses-permission android:name="android.permission.RECORD_AUDIO" />'
           if permission not in text:
-              text = text.replace('<application', permission + '\\n    <application', 1)
+              text = text.replace('<application', permission + '\n    <application', 1)
           manifest.write_text(text)
-          for name in ("android/app/build.gradle.kts", "android/app/build.gradle"):
-              gradle = Path(name)
-              if gradle.exists():
-                  data = gradle.read_text()
-                  data = data.replace("minSdk = flutter.minSdkVersion", "minSdk = 23")
-                  data = data.replace("minSdkVersion flutter.minSdkVersion", "minSdkVersion 23")
+
+          candidates = [Path("android/app/build.gradle.kts"), Path("android/app/build.gradle")]
+          found = False
+          for gradle in candidates:
+              if not gradle.exists():
+                  continue
+              data = gradle.read_text()
+              # Kotlin DSL: compileSdk = ..., Groovy DSL: compileSdkVersion ...
+              data, n1 = re.subn(r'(?m)^(\s*compileSdk\s*=\s*).+$', r'\g<1>36', data)
+              data, n2 = re.subn(r'(?m)^(\s*compileSdkVersion\s+).+$', r'\g<1>36', data)
+              if n1 + n2:
+                  found = True
                   gradle.write_text(data)
-          PY
+                  print(f"Updated {gradle}: compileSdk 36")
+          if not found:
+              raise SystemExit("ERROR: Could not locate app compileSdk declaration")
+          PYCODE
+          echo "--- Effective app compileSdk ---"
+          grep -nE 'compileSdk|compileSdkVersion' android/app/build.gradle* || true
+          grep -Eq 'compileSdk[[:space:]]*=[[:space:]]*36|compileSdkVersion[[:space:]]+36' android/app/build.gradle* || { echo 'compileSdk 36 not applied'; exit 1; }
 
       - name: Resolve packages
         run: flutter pub get
+
+      - name: Generate app launcher icon
+        run: dart run flutter_launcher_icons
 
       - name: Static analysis
         run: flutter analyze --no-pub --no-fatal-infos

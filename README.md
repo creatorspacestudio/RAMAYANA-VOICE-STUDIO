@@ -2,7 +2,7 @@
 
 Offline Flutter Android application for actor dialogue recording.
 
-## Included catalogue
+## Branding\n- Custom gold bow-and-microphone emblem included as the app launcher icon and in-app brand mark.\n- Supporting promotional poster included in assets/branding.\n\n## Included catalogue
 - 16 principal character banks
 - 320 dialogue records extracted from the supplied Master Game Design, Story, Character & Production Bible
 - 72-scene index
@@ -32,7 +32,7 @@ Supported: `.m4a`, `.mp3`, `.wav`, `.aac`.
 4. When the workflow finishes, open its run → Artifacts → download `RAMAYANA-VOICE-STUDIO-APK`.
 5. Extract the artifact ZIP to get `app-release.apk`.
 
-The workflow also runs `flutter analyze` before building. No Firebase, backend, login or internet connection is required by the app.
+The workflow configures Android compileSdk 36 (required by current Android plugins), generates the launcher icon, and runs `flutter analyze` before building. No Firebase, backend, login or internet connection is required by the app.
 
 ## Local build
 With Flutter installed:
@@ -53,3 +53,7 @@ git remote add origin https://github.com/creatorspacestudio/RAMAYANA-VOICE-STUDI
 git push -u origin main
 ```
 If the repository already has a remote and branch, use `git add .`, `git commit -m "Update offline voice studio"`, then `git push`.
+
+
+## Build size note
+The source ZIP is intentionally small because it contains source code and catalogue text, not a prebuilt APK or copied Android SDK. GitHub Actions compiles the APK and uploads the real installable binary. Do not pad the source archive with dummy data to target a size. The final APK size depends on Flutter, Android ABI and packaged assets.
