@@ -30,10 +30,18 @@ jobs:
           channel: stable
           cache: true
 
-      - name: Install Android SDK 36
+      - name: Set up Android SDK command-line tools
         uses: android-actions/setup-android@v3
-      - name: Install Android API 36 platform
-        run: sdkmanager "platforms;android-36" "build-tools;36.0.0"
+        with:
+          # The action's default "tools" package is obsolete and no longer exists.
+          packages: platform-tools
+
+      - name: Install Android API 36 platform and build tools
+        shell: bash
+        run: |
+          yes | sdkmanager --licenses >/dev/null || true
+          sdkmanager --install "platforms;android-36" "build-tools;36.0.0" "platform-tools"
+          sdkmanager --list_installed | grep -E 'platforms;android-36|build-tools;36.0.0'
 
       - name: Generate Android platform files
         run: flutter create --platforms=android --org com.creatorspacestudio --project-name ramayana_voice_studio .
