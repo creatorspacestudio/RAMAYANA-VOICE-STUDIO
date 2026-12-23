@@ -2,7 +2,6 @@
 import 'dart:async';
 import 'dart:convert';
 import 'dart:io';
-import 'dart:ui' show FontFeature;
 
 import 'package:archive/archive.dart';
 import 'package:audioplayers/audioplayers.dart';
@@ -240,7 +239,7 @@ class _StudioHomeState extends State<StudioHome> {
                   begin: Alignment.topLeft, end: Alignment.bottomRight,
                   colors: [Color(0xFF202A3B), Color(0xFF111722)],
                 ),
-                border: Border.all(color: gold.withOpacity(.35)),
+                border: Border.all(color: gold.withValues(alpha: .35)),
               ),
               child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
                 const Text('RECORDING SESSION', style: TextStyle(color: gold, letterSpacing: 2, fontSize: 10, fontWeight: FontWeight.w700)),
@@ -364,12 +363,12 @@ class DialogueCard extends StatelessWidget {
         padding: const EdgeInsets.all(15),
         decoration: BoxDecoration(
           color: panel, borderRadius: BorderRadius.circular(15),
-          border: Border.all(color: Colors.white.withOpacity(.06)),
+          border: Border.all(color: Colors.white.withValues(alpha: .06)),
         ),
         child: Row(children: [
           Container(
             width: 42, height: 42,
-            decoration: BoxDecoration(color: gold.withOpacity(.12), borderRadius: BorderRadius.circular(12)),
+            decoration: BoxDecoration(color: gold.withValues(alpha: .12), borderRadius: BorderRadius.circular(12)),
             child: const Icon(Icons.graphic_eq, color: gold, size: 20),
           ),
           const SizedBox(width: 12),
@@ -600,7 +599,7 @@ class _RecordingPageState extends State<RecordingPage> {
               decoration: BoxDecoration(color: panel, borderRadius: BorderRadius.circular(14), border: Border.all(color: Colors.white10)),
               child: Row(children: [
                 Container(width: 34, height: 34, alignment: Alignment.center,
-                  decoration: BoxDecoration(color: gold.withOpacity(.12), borderRadius: BorderRadius.circular(10)),
+                  decoration: BoxDecoration(color: gold.withValues(alpha: .12), borderRadius: BorderRadius.circular(10)),
                   child: Text('$n', style: const TextStyle(color: gold, fontWeight: FontWeight.w800))),
                 const SizedBox(width: 12),
                 Expanded(child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
@@ -623,7 +622,7 @@ class _RecordingPageState extends State<RecordingPage> {
             const SizedBox(height: 12),
             Container(
               padding: const EdgeInsets.all(14),
-              decoration: BoxDecoration(color: gold.withOpacity(.08), borderRadius: BorderRadius.circular(13)),
+              decoration: BoxDecoration(color: gold.withValues(alpha: .08), borderRadius: BorderRadius.circular(13)),
               child: const Text(
                 'Each dialogue has exactly three take slots. Re-recording a slot replaces only that take. Files remain private in app storage until you export a ZIP.',
                 style: TextStyle(color: Colors.white70, fontSize: 11, height: 1.5),
