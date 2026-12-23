@@ -1,0 +1,3402 @@
+{
+  "project": "RAMAYANA: THE LEGACY",
+  "source": "RAMAYANA_THE_LEGACY_MASTER_BIBLE_NEW.pdf",
+  "scenes": [
+    {
+      "id": "SC-001",
+      "number": 1,
+      "kanda": "BALA KANDA",
+      "title": "The Question of the Ideal Human"
+    },
+    {
+      "id": "SC-002",
+      "number": 2,
+      "kanda": "BALA KANDA",
+      "title": "The First Shloka"
+    },
+    {
+      "id": "SC-003",
+      "number": 3,
+      "kanda": "BALA KANDA",
+      "title": "Ayodhya, City of Order"
+    },
+    {
+      "id": "SC-004",
+      "number": 4,
+      "kanda": "BALA KANDA",
+      "title": "The Desire for Heirs"
+    },
+    {
+      "id": "SC-005",
+      "number": 5,
+      "kanda": "BALA KANDA",
+      "title": "The Four Princes"
+    },
+    {
+      "id": "SC-006",
+      "number": 6,
+      "kanda": "BALA KANDA",
+      "title": "Vishvamitra Arrives"
+    },
+    {
+      "id": "SC-007",
+      "number": 7,
+      "kanda": "BALA KANDA",
+      "title": "The Forest Trial"
+    },
+    {
+      "id": "SC-008",
+      "number": 8,
+      "kanda": "BALA KANDA",
+      "title": "The Sacrifice Protected"
+    },
+    {
+      "id": "SC-009",
+      "number": 9,
+      "kanda": "BALA KANDA",
+      "title": "The Sacred Weapons"
+    },
+    {
+      "id": "SC-010",
+      "number": 10,
+      "kanda": "BALA KANDA",
+      "title": "Ahalya’s Release"
+    },
+    {
+      "id": "SC-011",
+      "number": 11,
+      "kanda": "BALA KANDA",
+      "title": "Mithila and the Bow"
+    },
+    {
+      "id": "SC-012",
+      "number": 12,
+      "kanda": "BALA KANDA",
+      "title": "Sita and Rama Meet"
+    },
+    {
+      "id": "SC-013",
+      "number": 13,
+      "kanda": "BALA KANDA",
+      "title": "The Bow is Lifted"
+    },
+    {
+      "id": "SC-014",
+      "number": 14,
+      "kanda": "BALA KANDA",
+      "title": "The Weddings"
+    },
+    {
+      "id": "SC-015",
+      "number": 15,
+      "kanda": "BALA KANDA",
+      "title": "Parashurama’s Challenge"
+    },
+    {
+      "id": "SC-016",
+      "number": 16,
+      "kanda": "AYODHYA KANDA",
+      "title": "Ayodhya Prepares for Coronation"
+    },
+    {
+      "id": "SC-017",
+      "number": 17,
+      "kanda": "AYODHYA KANDA",
+      "title": "Manthara’s Warning"
+    },
+    {
+      "id": "SC-018",
+      "number": 18,
+      "kanda": "AYODHYA KANDA",
+      "title": "The Two Boons"
+    },
+    {
+      "id": "SC-019",
+      "number": 19,
+      "kanda": "AYODHYA KANDA",
+      "title": "Rama Accepts Exile"
+    },
+    {
+      "id": "SC-020",
+      "number": 20,
+      "kanda": "AYODHYA KANDA",
+      "title": "Sita Chooses the Forest"
+    },
+    {
+      "id": "SC-021",
+      "number": 21,
+      "kanda": "AYODHYA KANDA",
+      "title": "Lakshmana’s Vow"
+    },
+    {
+      "id": "SC-022",
+      "number": 22,
+      "kanda": "AYODHYA KANDA",
+      "title": "Farewell to Ayodhya"
+    },
+    {
+      "id": "SC-023",
+      "number": 23,
+      "kanda": "AYODHYA KANDA",
+      "title": "Guha and the River"
+    },
+    {
+      "id": "SC-024",
+      "number": 24,
+      "kanda": "AYODHYA KANDA",
+      "title": "Bharata Returns"
+    },
+    {
+      "id": "SC-025",
+      "number": 25,
+      "kanda": "AYODHYA KANDA",
+      "title": "The Sandals and the Throne"
+    },
+    {
+      "id": "SC-026",
+      "number": 26,
+      "kanda": "AYODHYA KANDA",
+      "title": "Chitrakuta’s Quiet Life"
+    },
+    {
+      "id": "SC-027",
+      "number": 27,
+      "kanda": "ARANYA KANDA",
+      "title": "The Sages’ Plea"
+    },
+    {
+      "id": "SC-028",
+      "number": 28,
+      "kanda": "ARANYA KANDA",
+      "title": "Panchavati"
+    },
+    {
+      "id": "SC-029",
+      "number": 29,
+      "kanda": "ARANYA KANDA",
+      "title": "Surpanakha’s Arrival"
+    },
+    {
+      "id": "SC-030",
+      "number": 30,
+      "kanda": "ARANYA KANDA",
+      "title": "The Attack on the Hermitage"
+    },
+    {
+      "id": "SC-031",
+      "number": 31,
+      "kanda": "ARANYA KANDA",
+      "title": "The Golden Deer"
+    },
+    {
+      "id": "SC-032",
+      "number": 32,
+      "kanda": "ARANYA KANDA",
+      "title": "The Distant Cry"
+    },
+    {
+      "id": "SC-033",
+      "number": 33,
+      "kanda": "ARANYA KANDA",
+      "title": "The Abduction"
+    },
+    {
+      "id": "SC-034",
+      "number": 34,
+      "kanda": "ARANYA KANDA",
+      "title": "Jatayu’s Stand"
+    },
+    {
+      "id": "SC-035",
+      "number": 35,
+      "kanda": "ARANYA KANDA",
+      "title": "The Empty Hermitage"
+    },
+    {
+      "id": "SC-036",
+      "number": 36,
+      "kanda": "ARANYA KANDA",
+      "title": "Kabandha and the Path Ahead"
+    },
+    {
+      "id": "SC-037",
+      "number": 37,
+      "kanda": "ARANYA KANDA",
+      "title": "Shabari’s Welcome"
+    },
+    {
+      "id": "SC-038",
+      "number": 38,
+      "kanda": "KISHKINDHA KANDA",
+      "title": "Meeting Hanuman"
+    },
+    {
+      "id": "SC-039",
+      "number": 39,
+      "kanda": "KISHKINDHA KANDA",
+      "title": "Sugriva’s Alliance"
+    },
+    {
+      "id": "SC-040",
+      "number": 40,
+      "kanda": "KISHKINDHA KANDA",
+      "title": "Vali and Sugriva"
+    },
+    {
+      "id": "SC-041",
+      "number": 41,
+      "kanda": "KISHKINDHA KANDA",
+      "title": "Tara’s Grief and Angada"
+    },
+    {
+      "id": "SC-042",
+      "number": 42,
+      "kanda": "KISHKINDHA KANDA",
+      "title": "The Search Begins"
+    },
+    {
+      "id": "SC-043",
+      "number": 43,
+      "kanda": "KISHKINDHA KANDA",
+      "title": "Sampati’s Revelation"
+    },
+    {
+      "id": "SC-044",
+      "number": 44,
+      "kanda": "KISHKINDHA KANDA",
+      "title": "Hanuman Remembers His…"
+    },
+    {
+      "id": "SC-045",
+      "number": 45,
+      "kanda": "SUNDARA KANDA",
+      "title": "The Leap Across the Ocean"
+    },
+    {
+      "id": "SC-046",
+      "number": 46,
+      "kanda": "SUNDARA KANDA",
+      "title": "Lanka by Night"
+    },
+    {
+      "id": "SC-047",
+      "number": 47,
+      "kanda": "SUNDARA KANDA",
+      "title": "The Search in Ashoka Grove"
+    },
+    {
+      "id": "SC-048",
+      "number": 48,
+      "kanda": "SUNDARA KANDA",
+      "title": "The Ring and the Message"
+    },
+    {
+      "id": "SC-049",
+      "number": 49,
+      "kanda": "SUNDARA KANDA",
+      "title": "The Choice to Stay or Return"
+    },
+    {
+      "id": "SC-050",
+      "number": 50,
+      "kanda": "SUNDARA KANDA",
+      "title": "The Burning of Lanka"
+    },
+    {
+      "id": "SC-051",
+      "number": 51,
+      "kanda": "SUNDARA KANDA",
+      "title": "Hanuman Returns"
+    },
+    {
+      "id": "SC-052",
+      "number": 52,
+      "kanda": "YUDDHA KANDA",
+      "title": "The March to the Ocean"
+    },
+    {
+      "id": "SC-053",
+      "number": 53,
+      "kanda": "YUDDHA KANDA",
+      "title": "Vibhishana Seeks Refuge"
+    },
+    {
+      "id": "SC-054",
+      "number": 54,
+      "kanda": "YUDDHA KANDA",
+      "title": "The War for Lanka"
+    },
+    {
+      "id": "SC-055",
+      "number": 55,
+      "kanda": "YUDDHA KANDA",
+      "title": "Indrajit’s Illusion and the Wound"
+    },
+    {
+      "id": "SC-056",
+      "number": 56,
+      "kanda": "YUDDHA KANDA",
+      "title": "Hanuman and the Life-Giving…"
+    },
+    {
+      "id": "SC-057",
+      "number": 57,
+      "kanda": "YUDDHA KANDA",
+      "title": "Kumbhakarna Awakens"
+    },
+    {
+      "id": "SC-058",
+      "number": 58,
+      "kanda": "YUDDHA KANDA",
+      "title": "Ravana’s Last Counsel Ignored"
+    },
+    {
+      "id": "SC-059",
+      "number": 59,
+      "kanda": "YUDDHA KANDA",
+      "title": "Rama and Ravana"
+    },
+    {
+      "id": "SC-060",
+      "number": 60,
+      "kanda": "YUDDHA KANDA",
+      "title": "Mandodari’s Lament"
+    },
+    {
+      "id": "SC-061",
+      "number": 61,
+      "kanda": "YUDDHA KANDA",
+      "title": "Sita’s Return and the Fire Ordeal"
+    },
+    {
+      "id": "SC-062",
+      "number": 62,
+      "kanda": "YUDDHA KANDA",
+      "title": "The Return to Ayodhya"
+    },
+    {
+      "id": "SC-063",
+      "number": 63,
+      "kanda": "YUDDHA KANDA",
+      "title": "The Coronation"
+    },
+    {
+      "id": "SC-064",
+      "number": 64,
+      "kanda": "UTTARA KANDA",
+      "title": "The Years of Rule"
+    },
+    {
+      "id": "SC-065",
+      "number": 65,
+      "kanda": "UTTARA KANDA",
+      "title": "The Rumour and the King’s…"
+    },
+    {
+      "id": "SC-066",
+      "number": 66,
+      "kanda": "UTTARA KANDA",
+      "title": "Sita at Valmiki’s Hermitage"
+    },
+    {
+      "id": "SC-067",
+      "number": 67,
+      "kanda": "UTTARA KANDA",
+      "title": "Lava and Kusha Learn the Song"
+    },
+    {
+      "id": "SC-068",
+      "number": 68,
+      "kanda": "UTTARA KANDA",
+      "title": "The Horse and the Challenge"
+    },
+    {
+      "id": "SC-069",
+      "number": 69,
+      "kanda": "UTTARA KANDA",
+      "title": "The Song in the Royal Assembly"
+    },
+    {
+      "id": "SC-070",
+      "number": 70,
+      "kanda": "UTTARA KANDA",
+      "title": "Sita’s Final Appeal"
+    },
+    {
+      "id": "SC-071",
+      "number": 71,
+      "kanda": "UTTARA KANDA",
+      "title": "Rama’s Last Journey"
+    },
+    {
+      "id": "SC-072",
+      "number": 72,
+      "kanda": "UTTARA KANDA",
+      "title": "Final Epilogue"
+    }
+  ],
+  "characters": [
+    {
+      "name": "Bharata",
+      "id": "BHARATA",
+      "description": "Emotional restraint, humility, moral clarity and renunciation. Avoid self-pity; let sincerity carry the performance."
+    },
+    {
+      "name": "Dasharatha",
+      "id": "DASHARATHA",
+      "description": "A loving king under the weight of promises and grief. Royal dignity should coexist with emotional vulnerability."
+    },
+    {
+      "name": "Hanuman",
+      "id": "HANUMAN",
+      "description": "Authored playable mission character. Articulate, humble, bright and devoted. Strength is grounded in service and clarity."
+    },
+    {
+      "name": "Jatayu",
+      "id": "JATAYU",
+      "description": "Elderly courage, dignity and protective resolve. Use measured breath and physical limitation without reducing resolve."
+    },
+    {
+      "name": "Kaikeyi",
+      "id": "KAIKEYI",
+      "description": "A consequential royal figure. Play motive and conflict without caricature; show the cost of decisions."
+    },
+    {
+      "name": "Kusha",
+      "id": "KUSHA",
+      "description": "Thoughtful, steady and observant. Distinguish his rhythm from Lava without making the pair feel unrelated."
+    },
+    {
+      "name": "Lakshmana",
+      "id": "LAKSHMANA",
+      "description": "Primary playable hero. Energetic, protective, loyal and alert. Let intensity come from urgency and loyalty, not constant shouting."
+    },
+    {
+      "name": "Lava",
+      "id": "LAVA",
+      "description": "Curious, bright and questioning. The performance should feel youthful, observant and sincere."
+    },
+    {
+      "name": "Mandodari",
+      "id": "MANDODARI",
+      "description": "Intelligent, composed, perceptive and grieving. Her warnings carry authority, not helplessness."
+    },
+    {
+      "name": "Rama",
+      "id": "RAMA",
+      "description": "Primary playable hero. Composed, warm, principled and restrained. Performance should be compassionate and precise; anger is controlled and rare."
+    },
+    {
+      "name": "Ravana",
+      "id": "RAVANA",
+      "description": "Commanding, learned and articulate; pride gradually gives way to isolation. Avoid cartoon villain delivery."
+    },
+    {
+      "name": "Shatrughna",
+      "id": "SHATRUGHNA",
+      "description": "Loyal, disciplined and supportive. Keep the delivery direct and grounded."
+    },
+    {
+      "name": "Sita",
+      "id": "SITA",
+      "description": "Central character. Gentle but unwavering, intelligent, dignified and self-possessed. Softness must never sound weak; anger is clear and controlled."
+    },
+    {
+      "name": "Sugriva",
+      "id": "SUGRIVA",
+      "description": "A leader shaped by fear, loss, alliance and responsibility. Balance vulnerability with the burden of leadership."
+    },
+    {
+      "name": "Vali",
+      "id": "VALI",
+      "description": "Powerful, proud and complex. Avoid one-note villain portrayal; preserve conviction and consequence."
+    },
+    {
+      "name": "Vibhishana",
+      "id": "VIBHISHANA",
+      "description": "Measured, thoughtful and morally clear. His conflict should feel reasoned, not opportunistic."
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "DB-RAMA-001",
+      "character": "Rama",
+      "hinglish": "Pita ka vachan mere liye rajya se bada hai. Main van jaaunga, aur unke shabd ko apna kartavya banaunga.",
+      "english": "My father’s promise is greater to me wasn the kingdom. I will go to the forest, and unke shnowd ko one’s own duty banotunga.",
+      "sourcePage": 619,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-RAMA-002",
+      "character": "Rama",
+      "hinglish": "Mujhe singhasan se moh nahi. Agar mere jaane se pita ka satya bana rahe, toh yahi uchit hai.",
+      "english": "I have no attachment to the throne. If my departure allows father ka truth banot may remain, then yahi appropriate is.",
+      "sourcePage": 620,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-RAMA-003",
+      "character": "Rama",
+      "hinglish": "Rajya ka adhikaar janm se mil sakta hai, par rajadharma har din apne karm se nibhana padta hai.",
+      "english": "kingdom ka adhikaar janm se mil sakta is, par rajaduty har din one’s own karm se nibhanot padta is.",
+      "sourcePage": 621,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-RAMA-004",
+      "character": "Rama",
+      "hinglish": "Main apne nirnay ka bhaar khud uthaunga; kisi nirdosh ko uska dard nahi dena chahta.",
+      "english": "I one’s own decision ka bhaar khud uwasunga; any nirdosh ko uska pain not denot chahta.",
+      "sourcePage": 622,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-RAMA-005",
+      "character": "Rama",
+      "hinglish": "Sita, tumhara sahas mere saath hai. Van ka kathin raasta bhi tumhare vishwas se halka ho jaata hai.",
+      "english": "Sita, your courage my together is. forest ka difficult path also youhare faith se halka ho jaata is.",
+      "sourcePage": 623,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-RAMA-006",
+      "character": "Rama",
+      "hinglish": "Lakshmana, tumhara saath mere liye bal hai. Bas apne hriday ko krodh se kabhi andha mat hone dena.",
+      "english": "Lakshhearta, your together for me bal is. Bas one’s own heart ko anger se whenhi andha do not hone denot.",
+      "sourcePage": 624,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-RAMA-007",
+      "character": "Rama",
+      "hinglish": "Bharata, tumne jo tyag kiya hai, woh mere liye kisi vijay se kam nahi.",
+      "english": "Bharata, youne that which tyag kiya is, woh for me any victory se kam not.",
+      "sourcePage": 625,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-RAMA-008",
+      "character": "Rama",
+      "hinglish": "Maa, aapka aashirvaad mere har kadam ke saath chalega.",
+      "english": "Mother, may your blessings my har kadam ke together chalega.",
+      "sourcePage": 626,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-RAMA-009",
+      "character": "Rama",
+      "hinglish": "Yudh tabhi uchit hai jab anyaay ko rokne ka aur koi marg na bache.",
+      "english": "War is justified only jnow anyaay ko rokne ka and anyone path not bache.",
+      "sourcePage": 627,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-RAMA-010",
+      "character": "Rama",
+      "hinglish": "Shastra uthana saral hai; use kab rokna hai, yahi asli pariksha hai.",
+      "english": "Taking up a weapon is easy; use when roknot is, yahi true pariksha is.",
+      "sourcePage": 628,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-RAMA-011",
+      "character": "Rama",
+      "hinglish": "Main vijay ke liye nahi, Sita ki mukti aur dharma ki raksha ke liye yudh kar raha hoon.",
+      "english": "I victory ke liye not, Sita ki mukti and the protection of duty ke liye war kar raha am.",
+      "sourcePage": 629,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-RAMA-012",
+      "character": "Rama",
+      "hinglish": "Shatru ka apmaan karna veerta nahi. Vijay ke baad bhi maryada nahi chhodni chahiye.",
+      "english": "Shatru ka apmothern to do veerta not. Even after victory also honour not chhodni should.",
+      "sourcePage": 630,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-RAMA-013",
+      "character": "Rama",
+      "hinglish": "Mere hriday mein dukh hai, par dukh mujhe kartavya se door nahi karega.",
+      "english": "There is sorrow in my heart, par sorrow mujhe duty se door not karega.",
+      "sourcePage": 631,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-RAMA-014",
+      "character": "Rama",
+      "hinglish": "Jatayu, tumne apne praan dekar jo kiya, uska rin main kabhi nahi chuka sakta.",
+      "english": "Jatayu, youne at the cost of your own life that which kiya, uska rin I never chuka sakta.",
+      "sourcePage": 632,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-RAMA-015",
+      "character": "Rama",
+      "hinglish": "Lakshmana, tumhari chot dekhkar mera man kamp raha hai. Tum mere bhai ho, meri shakti ho.",
+      "english": "Lakshhearta, your chot dekhkar my heart kamp raha is. you my brother ho, my strength ho.",
+      "sourcePage": 633,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-RAMA-016",
+      "character": "Rama",
+      "hinglish": "Kabhi-kabhi sahi nirnay bhi hriday ko tod dete hain. Phir bhi unka uttar dena padta hai.",
+      "english": "whenhi-whenhi right decision also heart ko tod dete are. again also unka uttar denot padta is.",
+      "sourcePage": 634,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-RAMA-017",
+      "character": "Rama",
+      "hinglish": "Yeh rajya mera nahi, praja ka hai. Raja ka pehla dharma unki baat sunna hai.",
+      "english": "Yeh kingdom my not, the people ka is. Raja ka pehla duty unki baat sunnot is.",
+      "sourcePage": 635,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-RAMA-018",
+      "character": "Rama",
+      "hinglish": "Hanuman, tumhari seva ko main keval puraskaar se nahi, apne hriday ke samman se yaad rakhunga.",
+      "english": "Hanuheart, your service ko I only puraskaar se not, one’s own heart ke respect se yaad rakhunga.",
+      "sourcePage": 636,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-RAMA-019",
+      "character": "Rama",
+      "hinglish": "Vibhishana, tumne satya ka saath diya. Ab Lanka ko nyay aur daya ke saath sambhalna.",
+      "english": "Vialsoshanot, youne truth ka together diya. now Lanka ko justice and compassion ke together sambhalnot.",
+      "sourcePage": 637,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-RAMA-020",
+      "character": "Rama",
+      "hinglish": "Meri katha tabhi arth rakhegi jab log mujhse prashn bhi karenge aur mere karm se seekhenge.",
+      "english": "my kawas taalso arth rakhegi jnow people mujhse prashn also karenge and my karm se seekhenge.",
+      "sourcePage": 638,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-SITA-001",
+      "character": "Sita",
+      "hinglish": "Prabhu, van ka jeevan kathin hoga, par mera nirnay spasht hai. Main apni ichchha se aapke saath chalungi.",
+      "english": "Lord, forest ka life difficult will be, par my decision spasht is. I one’s own ichchha se youke together chalungi.",
+      "sourcePage": 640,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-SITA-002",
+      "character": "Sita",
+      "hinglish": "Mera sukh mahalon mein nahi, apno ke saath aur apne satya ke saath hai.",
+      "english": "my happiness mahalon mein not, apno ke together and one’s own truth ke together is.",
+      "sourcePage": 641,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-SITA-003",
+      "character": "Sita",
+      "hinglish": "Mujhe suraksha ke naam par chup mat kijiye. Main apne jeevan ke nirnay samajhkar leti hoon.",
+      "english": "Mujhe suprotection ke notam par chup do not kijiye. I one’s own life ke decision samajhkar leti am.",
+      "sourcePage": 642,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-SITA-004",
+      "character": "Sita",
+      "hinglish": "Prem ka arth kisi ke peeche chalna hi nahi; kabhi-kabhi saath khade rehna bhi hota hai.",
+      "english": "love ka arth any ke peeche chalnot hi not; whenhi-whenhi together khade rehnot also hota is.",
+      "sourcePage": 643,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-SITA-005",
+      "character": "Sita",
+      "hinglish": "Is van ki shaanti mein ek alag hi sundarta hai. Har ped, har pakshi jaise apni kahani suna raha hai.",
+      "english": "Is forest ki shaanti mein ek alag hi sundarta is. Har ped, har pakshi jaise one’s own kahani sunot raha is.",
+      "sourcePage": 644,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-SITA-006",
+      "character": "Sita",
+      "hinglish": "Lakshmana, is parna-kuti ko ghar banane ke liye bahut kuch nahi chahiye—bas prem aur samman.",
+      "english": "Lakshhearta, is parnot-kuti ko ghar banotne ke liye bahut kuch not should—bas love and respect.",
+      "sourcePage": 645,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-SITA-007",
+      "character": "Sita",
+      "hinglish": "Prakriti ko jeetna nahi, samajhna chahiye. Van humein jeene ka dhairya sikhata hai.",
+      "english": "Prakriti ko jeetnot not, to understand should. forest weein jeene ka disrya sikhata is.",
+      "sourcePage": 646,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-SITA-008",
+      "character": "Sita",
+      "hinglish": "Aaj ka din shaant hai. Kaash yeh shaanti humare saath bani rahe.",
+      "english": "today ka din shaant is. Kaash yeh shaanti weare together bani may remain.",
+      "sourcePage": 647,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-SITA-009",
+      "character": "Sita",
+      "hinglish": "Ravana, tumhara vaibhav mujhe prabhavit nahi karta. Adharm ke saamne sona bhi andhera hai.",
+      "english": "Raforesta, your vaibhav mujhe prnowhavit not karta. before unrighteousness sonot also andhera is.",
+      "sourcePage": 648,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-SITA-010",
+      "character": "Sita",
+      "hinglish": "Mere sharir ko bandi bana sakte ho, mere vichaar aur vishwas ko nahi.",
+      "english": "my sharir ko bandi banot sakte ho, my vichaar and faith ko not.",
+      "sourcePage": 649,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-SITA-011",
+      "character": "Sita",
+      "hinglish": "Mujhe dhamki dekar jhukaya nahi ja sakta. Main apne satya par atal hoon.",
+      "english": "Mujhe dhamki dekar jhukaya not ja sakta. I one’s own truth par atal am.",
+      "sourcePage": 650,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-SITA-012",
+      "character": "Sita",
+      "hinglish": "Tumhari shakti ka saboot tumhara rajya nahi, tumhare nirnay hain. Aur tumhare nirnay tumhe gira rahe hain.",
+      "english": "your strength ka alloot your kingdom not, youhare decision are. and youhare decision youhe gira may remain are.",
+      "sourcePage": 651,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-SITA-013",
+      "character": "Sita",
+      "hinglish": "Mere bachchon ko pehle daya sikhani hai, phir dhanush chalana. Shakti bina daya ke adhuri hai.",
+      "english": "my bachchon ko pehle compassion sikhani is, again bow chalanot. strength without compassion ke adhuri is.",
+      "sourcePage": 652,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-SITA-014",
+      "character": "Sita",
+      "hinglish": "Lava, Kusha, prashn poochne se kabhi mat darna. Satya ko samajhne ke liye vivek chahiye.",
+      "english": "Lava, Kusha, prashn poochne se whenhi do not darnot. truth ko samajhne ke liye vivek should.",
+      "sourcePage": 653,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-SITA-015",
+      "character": "Sita",
+      "hinglish": "Tum dono ek doosre ke saathi ho, pratiyogi nahi. Ek ki jeet tabhi poori hai jab doosra bhi surakshit ho.",
+      "english": "you dono ek doosre ke togetheri ho, pratiyogi not. Ek ki jeet taalso poori is jnow doosra also surakshit ho.",
+      "sourcePage": 654,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-SITA-016",
+      "character": "Sita",
+      "hinglish": "Mera dukh tumhara bojh nahi. Tumhara bhavishya tumhare apne satya se banega.",
+      "english": "my sorrow your bojh not. your bhavishya youhare one’s own truth se banega.",
+      "sourcePage": 655,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-SITA-017",
+      "character": "Sita",
+      "hinglish": "Mere satya ko kisi ki anumati ki zaroorat nahi. Main apni garima ke saath khadi hoon.",
+      "english": "my truth ko any ki anudo noti ki zaroorat not. I one’s own garima ke together khadi am.",
+      "sourcePage": 656,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-SITA-018",
+      "character": "Sita",
+      "hinglish": "Maine har paristhiti mein apne vachan aur maryada ka paalan kiya hai. Aaj bhi wahi satya mera sahara hai.",
+      "english": "Ie har pariswasti mein one’s own vachan and honour ka paalan kiya is. today also wahi truth my sahara is.",
+      "sourcePage": 657,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-SITA-019",
+      "character": "Sita",
+      "hinglish": "Mujhe daya nahi, nyay chahiye. Aur sabse pehle apne astitva ka samman chahiye.",
+      "english": "Mujhe compassion not, justice should. and allse pehle one’s own astitva ka respect should.",
+      "sourcePage": 658,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-SITA-020",
+      "character": "Sita",
+      "hinglish": "Dharti Mata, agar mera jeevan satya aur nishtha ka raha hai, toh mujhe apni god mein sthaan dein.",
+      "english": "Dharti mother, if my life truth and nishwas ka raha is, then mujhe one’s own god mein swasan dein.",
+      "sourcePage": 659,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-LAKSHMANA-001",
+      "character": "Lakshmana",
+      "hinglish": "Bhaiya, aapka saath mere liye kisi rajya ya sukh se bada hai.",
+      "english": "elder brother, your together for me any kingdom ya happiness se greater is.",
+      "sourcePage": 661,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-LAKSHMANA-002",
+      "character": "Lakshmana",
+      "hinglish": "Aap aage chaliye. Jab tak main saath hoon, aapko akela mehsoos nahi hone dunga.",
+      "english": "you aage chaliye. Jnow tak I together am, youko akela mehsoos not hone dunga.",
+      "sourcePage": 662,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-LAKSHMANA-003",
+      "character": "Lakshmana",
+      "hinglish": "Mujhe aapki seva karne dijiye. Yeh mera adhikaar nahi, mera prem aur kartavya hai.",
+      "english": "Mujhe your service karne dijiye. Yeh my adhikaar not, my love and duty is.",
+      "sourcePage": 663,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-LAKSHMANA-004",
+      "character": "Lakshmana",
+      "hinglish": "Bhaiya, main aapke nirnay ka samman karta hoon, par apni chinta chupana mere bas mein nahi.",
+      "english": "elder brother, I youke decision ka respect karta am, par one’s own chinta chupanot my bas mein not.",
+      "sourcePage": 664,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-LAKSHMANA-005",
+      "character": "Lakshmana",
+      "hinglish": "Mata Sita, kripya aashram se door mat jaiye. Van mein har aawaz ka arth samajhna zaroori hai.",
+      "english": "mother Sita, kripya aashram se door do not jaiye. forest mein har aawaz ka arth to understand zaroori is.",
+      "sourcePage": 665,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-LAKSHMANA-006",
+      "character": "Lakshmana",
+      "hinglish": "Mera dhanush tabhi uthega jab kisi nirdosh ki raksha karni hogi.",
+      "english": "my bow taalso uthega jnow any nirdosh ki protection karni will be.",
+      "sourcePage": 666,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-LAKSHMANA-007",
+      "character": "Lakshmana",
+      "hinglish": "Main pehle sthiti samajhunga, phir prahar karunga. Krodh mein liya nirnay sabko nuksaan pahunchata hai.",
+      "english": "I pehle swasti samajhunga, again prahar I will do. anger mein liya decision allko nuksaan pahunchata is.",
+      "sourcePage": 667,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-LAKSHMANA-008",
+      "character": "Lakshmana",
+      "hinglish": "Jo Rama aur Sita mata ko haani pahunchana chahega, use pehle mere sankalp ka saamna karna hoga.",
+      "english": "that which Rama and Sita mother ko haani pahunchanot chahega, use pehle my resolve ka saamnot to do will be.",
+      "sourcePage": 668,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-LAKSHMANA-009",
+      "character": "Lakshmana",
+      "hinglish": "Mujhe anyaay dekhkar krodh aata hai, par main apne krodh ko apna swami nahi banne dunga.",
+      "english": "Mujhe anyaay dekhkar anger aata is, par I one’s own anger ko one’s own swami not banne dunga.",
+      "sourcePage": 669,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-LAKSHMANA-010",
+      "character": "Lakshmana",
+      "hinglish": "Kaikeyi ke nirnay ne Ayodhya ko dukh diya hai, lekin main maryada ki seema nahi todunga.",
+      "english": "Kaikeyi ke decision ne Ayodhya ko sorrow diya is, but I honour ki seema not todunga.",
+      "sourcePage": 670,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-LAKSHMANA-011",
+      "character": "Lakshmana",
+      "hinglish": "Bhaiya, aapka dhairya mujhe rokta hai. Main apni shakti ko sahi samay ke liye sambhal kar rakhunga.",
+      "english": "elder brother, your disrya mujhe rokta is. I one’s own strength ko right time ke liye sambhal kar rakhunga.",
+      "sourcePage": 671,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-LAKSHMANA-012",
+      "character": "Lakshmana",
+      "hinglish": "Yudh mein tez hona zaroori hai, lekin sochna usse bhi zyada zaroori.",
+      "english": "war mein tez honot zaroori is, but sochnot usse also zyada zaroori.",
+      "sourcePage": 672,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-LAKSHMANA-013",
+      "character": "Lakshmana",
+      "hinglish": "Vanar sena, apni panktiyan sambhalo! Ek doosre ki raksha karte hue aage badho!",
+      "english": "forestar senot, one’s own panktiyan sambhalo! Ek doosre ki protection karte hue aage badho!",
+      "sourcePage": 673,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-LAKSHMANA-014",
+      "character": "Lakshmana",
+      "hinglish": "Indrajit ki maya ko samajhna hoga. Har chamak sach nahi hoti.",
+      "english": "Indrajit ki maya ko to understand will be. Har chamak sach not hoti.",
+      "sourcePage": 674,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-LAKSHMANA-015",
+      "character": "Lakshmana",
+      "hinglish": "Mujhe chot lagi hai toh kya hua? Jab tak saans hai, main apna kartavya nahi chhodunga.",
+      "english": "Mujhe chot lagi is then what hua? Jnow tak saans is, I one’s own duty not chhodunga.",
+      "sourcePage": 675,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-LAKSHMANA-016",
+      "character": "Lakshmana",
+      "hinglish": "Bhaiya, vijay ke baad bhi humein apne shatru ke parivaar ka dukh samajhna hoga.",
+      "english": "elder brother, Even after victory also weein one’s own shatru ke parivaar ka sorrow to understand will be.",
+      "sourcePage": 676,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-LAKSHMANA-017",
+      "character": "Lakshmana",
+      "hinglish": "Kabhi-kabhi main bhi thak jaata hoon, par aap dono ko dekhkar phir khada ho jaata hoon.",
+      "english": "whenhi-whenhi I also wask jaata am, par you dono ko dekhkar again khada ho jaata am.",
+      "sourcePage": 677,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-LAKSHMANA-018",
+      "character": "Lakshmana",
+      "hinglish": "Maa Sumitra ne mujhe seva ka marg diya. Main us marg par poore man se chalunga.",
+      "english": "mother Sumitra ne mujhe service ka path diya. I us path par poore heart se chalunga.",
+      "sourcePage": 678,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-LAKSHMANA-019",
+      "character": "Lakshmana",
+      "hinglish": "Bhaiya, agar main kabhi kathor bol doon, toh samajhna uske peeche chinta hai, ahankaar nahi.",
+      "english": "elder brother, if I whenhi kathor bol doon, then to understand uske peeche chinta is, pride not.",
+      "sourcePage": 679,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-LAKSHMANA-020",
+      "character": "Lakshmana",
+      "hinglish": "Aaj van shaant hai. Kaash kuch pal ke liye yudh aur chinta dono door ho jaayein.",
+      "english": "today forest shaant is. Kaash kuch pal ke liye war and chinta dono door ho jaayein.",
+      "sourcePage": 680,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-HANUMAN-001",
+      "character": "Hanuman",
+      "hinglish": "Aapke tej mein veerta hai, aur vaani mein vinamrata. Kripya batayein, main aapki kya seva kar sakta hoon?",
+      "english": "youke tej mein veerta is, and vaani mein vinotmrata. Kripya batayein, I your what service kar sakta am?",
+      "sourcePage": 682,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-HANUMAN-002",
+      "character": "Hanuman",
+      "hinglish": "Buddhi ka upyog tabhi safal hai jab woh kisi ke hit mein lage.",
+      "english": "Buddhi ka upyog taalso safal is jnow woh any ke hit mein lage.",
+      "sourcePage": 683,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-HANUMAN-003",
+      "character": "Hanuman",
+      "hinglish": "Main apne bal ka ghamand nahi karta. Jo kuch hai, Prabhu ke karya ke liye hai.",
+      "english": "I one’s own bal ka ghaheartd not karta. that which kuch is, Lord ke karya ke liye is.",
+      "sourcePage": 684,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-HANUMAN-004",
+      "character": "Hanuman",
+      "hinglish": "Sahi samay par sahi shabd bhi ek shastra ki tarah kaam karte hain.",
+      "english": "right time par right shnowd also ek weapon ki tarah kaam karte are.",
+      "sourcePage": 685,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-HANUMAN-005",
+      "character": "Hanuman",
+      "hinglish": "Jai Shri Rama! Yeh saagar mere saamne hai, par mera sankalp isse bhi vishal hai.",
+      "english": "Jai Shri Rama! Yeh saif my saamne is, par my resolve isse also vishal is.",
+      "sourcePage": 686,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-HANUMAN-006",
+      "character": "Hanuman",
+      "hinglish": "Main lautunga, kyunki mujhe Sita mata tak aasha pahunchani hai.",
+      "english": "I lautunga, because mujhe Sita mother tak aasha pahunchani is.",
+      "sourcePage": 687,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-HANUMAN-007",
+      "character": "Hanuman",
+      "hinglish": "Mushkil raasta dekhkar rukna nahi; pehle apne uddeshya ko yaad karo.",
+      "english": "Mushkil path dekhkar ruknot not; pehle one’s own uddeshya ko yaad karo.",
+      "sourcePage": 688,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-HANUMAN-008",
+      "character": "Hanuman",
+      "hinglish": "Meri gati meri shakti se nahi, mere kartavya se janam leti hai.",
+      "english": "my gati my strength se not, my duty se janotm leti is.",
+      "sourcePage": 689,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-HANUMAN-009",
+      "character": "Hanuman",
+      "hinglish": "Mata, main aapke saamne vinamrata se aaya hoon. Yeh Rama ji ki anguthi aapke liye hai.",
+      "english": "mother, I youke saamne vinotmrata se aaya am. Yeh Rama ji ki anguwas youke liye is.",
+      "sourcePage": 690,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-HANUMAN-010",
+      "character": "Hanuman",
+      "hinglish": "Prabhu aapko bhule nahi. Unka har din aapki khoj aur aapki mukti ke sankalp mein beet raha hai.",
+      "english": "Lord youko bhule not. Unka har din your khoj and your mukti ke resolve mein beet raha is.",
+      "sourcePage": 691,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-HANUMAN-011",
+      "character": "Hanuman",
+      "hinglish": "Aapka dhairya dekhkar mera hriday aadar se bhar gaya hai.",
+      "english": "your disrya dekhkar my heart aadar se bhar gaya is.",
+      "sourcePage": 692,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-HANUMAN-012",
+      "character": "Hanuman",
+      "hinglish": "Aapka sandesh main shabd-shabd Prabhu tak pahunchaoonga.",
+      "english": "your sandesh I shnowd-shnowd Lord tak pahunchaoonga.",
+      "sourcePage": 693,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-HANUMAN-013",
+      "character": "Hanuman",
+      "hinglish": "Lanka ki deewarein unchi ho sakti hain, par satya ka sandesh unse nahi rukta.",
+      "english": "Lanka ki deewarein unchi ho sakti are, par truth ka sandesh unse not rukta.",
+      "sourcePage": 694,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-HANUMAN-014",
+      "character": "Hanuman",
+      "hinglish": "Agar raasta band ho, toh seva ka naya raasta khojo. Haar maanna mera dharma nahi.",
+      "english": "if path band ho, then service ka new path khothat which. Haar mothernnot My duty not.",
+      "sourcePage": 695,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-HANUMAN-015",
+      "character": "Hanuman",
+      "hinglish": "Mujhe apni vijay nahi chahiye. Mujhe bas Prabhu ka karya poora karna hai.",
+      "english": "Mujhe one’s own victory not should. Mujhe bas Lord ka karya complete must do.",
+      "sourcePage": 696,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-HANUMAN-016",
+      "character": "Hanuman",
+      "hinglish": "Jab tak saathi sankat mein hain, vishraam ka adhikaar mujhe nahi.",
+      "english": "As long as my companions reI in danger, I have no right to rest.",
+      "sourcePage": 697,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-HANUMAN-017",
+      "character": "Hanuman",
+      "hinglish": "Prabhu, aapka vishwas hi mere liye sabse bada samman hai.",
+      "english": "Lord, your faith hi for me allse greater respect is.",
+      "sourcePage": 698,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-HANUMAN-018",
+      "character": "Hanuman",
+      "hinglish": "Sugriva, mitrata ka arth keval saath dena nahi, kathin samay mein sach bolna bhi hai.",
+      "english": "Sugriva, mitrata ka arth only together denot not, difficult time mein sach bolnot also is.",
+      "sourcePage": 699,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-HANUMAN-019",
+      "character": "Hanuman",
+      "hinglish": "Jambavan ji, aapke shabdon ne mujhe meri hi shakti ka smaran kara diya.",
+      "english": "Jambaforest ji, youke shnowdon ne mujhe my hi strength ka smaran kara diya.",
+      "sourcePage": 700,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-HANUMAN-020",
+      "character": "Hanuman",
+      "hinglish": "Jahan seva ka avsar ho, wahan Hanuman ko bulane ki zaroorat nahi—woh swayam pahunch jaayega.",
+      "english": "where service ka avsar ho, wahan Hanuheart ko bulane ki zaroorat not—woh swayam pahunch jaayega.",
+      "sourcePage": 701,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-BHARATA-001",
+      "character": "Bharata",
+      "hinglish": "Maa, yeh kaise ho gaya? Bhaiya ko van bhejkar mujhe jo rajya mile, woh mere liye shraap jaisa hai.",
+      "english": "mother, yeh how ho gaya? elder brother ko forest bhejkar mujhe that which kingdom mile, woh for me shryou jaisa is.",
+      "sourcePage": 703,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-BHARATA-002",
+      "character": "Bharata",
+      "hinglish": "Pita ke bina aur bhaiya ke bina yeh mahal mujhe khaali lagta hai.",
+      "english": "father ke without and elder brother ke without yeh mahal mujhe khaali lagta is.",
+      "sourcePage": 704,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-BHARATA-003",
+      "character": "Bharata",
+      "hinglish": "Main aapka putra hoon, lekin anyaay ka saathi nahi ban sakta.",
+      "english": "I your son am, but anyaay ka togetheri not ban sakta.",
+      "sourcePage": 705,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-BHARATA-004",
+      "character": "Bharata",
+      "hinglish": "Mujhe apne bhai ka adhikaar chahiye, unka singhasan nahi.",
+      "english": "Mujhe one’s own brother ka adhikaar should, unka singhasan not.",
+      "sourcePage": 706,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-BHARATA-005",
+      "character": "Bharata",
+      "hinglish": "Bhaiya, aapke bina Ayodhya ka har utsav adhura hai.",
+      "english": "elder brother, youke without Ayodhya ka har utsav adhura is.",
+      "sourcePage": 707,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-BHARATA-006",
+      "character": "Bharata",
+      "hinglish": "Aap mere liye keval bade bhai nahi, mere jeevan ka aadarsh hain.",
+      "english": "you for me only bade brother not, my life ka aadarsh are.",
+      "sourcePage": 708,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-BHARATA-007",
+      "character": "Bharata",
+      "hinglish": "Aap laut aaiye. Main aapke charanon mein rajya rakh dunga.",
+      "english": "you laut aaiye. I youke charanon mein kingdom rakh dunga.",
+      "sourcePage": 709,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-BHARATA-008",
+      "character": "Bharata",
+      "hinglish": "Aapka nirnay kathin hai, par main aapke vachan ka samman karunga.",
+      "english": "your decision difficult is, par I youke vachan ka respect I will do.",
+      "sourcePage": 710,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-BHARATA-009",
+      "character": "Bharata",
+      "hinglish": "Yeh paduka singhasan par rahengi. Main keval aapka pratinidhi bankar rajya chalaunga.",
+      "english": "Yeh paduka singhasan par may remainngi. I only your pratinidhi bankar kingdom chalaunga.",
+      "sourcePage": 711,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-BHARATA-010",
+      "character": "Bharata",
+      "hinglish": "Main rajya ka sukh nahi loonga. Mera jeevan aapki wapsi ki pratiksha mein rahega.",
+      "english": "I kingdom ka happiness not loonga. my life your wapsi ki pratiksha mein will reI.",
+      "sourcePage": 712,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-BHARATA-011",
+      "character": "Bharata",
+      "hinglish": "Har din main yaad rakhunga ki Ayodhya ka asli raja van mein apna vachan nibha raha hai.",
+      "english": "Har din I yaad rakhunga ki Ayodhya ka true raja forest mein one’s own vachan nibha raha is.",
+      "sourcePage": 713,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-BHARATA-012",
+      "character": "Bharata",
+      "hinglish": "Mere liye seva hi shasan hai.",
+      "english": "for me service hi shasan is.",
+      "sourcePage": 714,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-BHARATA-013",
+      "character": "Bharata",
+      "hinglish": "Praja ki samasya sunna rajya ka pehla kartavya hai. Kisi ki aawaz mahal ke bahar na reh jaaye.",
+      "english": "the people ki samasya sunnot kingdom ka pehla duty is. any ki aawaz mahal ke outside not reh jaaye.",
+      "sourcePage": 715,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-BHARATA-014",
+      "character": "Bharata",
+      "hinglish": "Main nirnay lene se pehle dharma aur nyay dono ko samajhne ki koshish karunga.",
+      "english": "I decision lene se pehle duty and justice dono ko samajhne ki koshish I will do.",
+      "sourcePage": 716,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-BHARATA-015",
+      "character": "Bharata",
+      "hinglish": "Rajya mere naam par chal sakta hai, par uska aadarsh Rama ka hi rahega.",
+      "english": "kingdom my notam par chal sakta is, par uska aadarsh Rama ka hi will reI.",
+      "sourcePage": 717,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-BHARATA-016",
+      "character": "Bharata",
+      "hinglish": "Shakti ka sabse achha upyog logon ka bojh halka karna hai.",
+      "english": "strength ka allse achha upyog peopleon ka bojh halka must do.",
+      "sourcePage": 718,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-BHARATA-017",
+      "character": "Bharata",
+      "hinglish": "Kabhi-kabhi main sochta hoon, kaash main us din Ayodhya mein hota.",
+      "english": "whenhi-whenhi I sochta am, kaash I us din Ayodhya mein hota.",
+      "sourcePage": 719,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-BHARATA-018",
+      "character": "Bharata",
+      "hinglish": "Maa Kausalya, main aapke dukh ko mita nahi sakta, par aapke saath khada hoon.",
+      "english": "mother Kausalya, I youke sorrow ko mita not sakta, par youke together khada am.",
+      "sourcePage": 720,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-BHARATA-019",
+      "character": "Bharata",
+      "hinglish": "Shatrughna, humein krodh se nahi, dhairya se is ghar ko sambhalna hoga.",
+      "english": "Shatrughnot, weein anger se not, disrya se is ghar ko sambhalnot will be.",
+      "sourcePage": 721,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-BHARATA-020",
+      "character": "Bharata",
+      "hinglish": "Bhaiya lautenge. Main is vishwas ko apne antim din tak nahi chhodunga.",
+      "english": "elder brother lautenge. I is faith ko one’s own antim din tak not chhodunga.",
+      "sourcePage": 722,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-RAVANA-001",
+      "character": "Ravana",
+      "hinglish": "Lanka ka vaibhav mere purusharth se bana hai. Main apne rajya ko kisi ke saamne jhukne nahi doonga.",
+      "english": "Lanka ka vaibhav my purusharth se banot is. I one’s own kingdom ko any ke saamne jhukne not doonga.",
+      "sourcePage": 724,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-RAVANA-002",
+      "character": "Ravana",
+      "hinglish": "Mere darbar mein vidya aur shakti dono ka samman hota hai—jab tak ve meri aagya ka apmaan na karein.",
+      "english": "my darbar mein vidya and strength dono ka respect hota is—jnow tak ve my aagya ka apmothern not karein.",
+      "sourcePage": 725,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-RAVANA-003",
+      "character": "Ravana",
+      "hinglish": "Ek raja ko apni seemaon ka gyaan hona chahiye. Shayad main apni hi seema bhool raha hoon.",
+      "english": "Ek raja ko one’s own seemaon ka gyaan honot should. Shayad I one’s own hi seema bhool raha am.",
+      "sourcePage": 726,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-RAVANA-004",
+      "character": "Ravana",
+      "hinglish": "Meri aagya ke bina Lanka mein patta bhi nahi hilta—aisa main maanta raha hoon.",
+      "english": "my aagya ke without Lanka mein patta also not hilta—aisa I mothernta raha am.",
+      "sourcePage": 727,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-RAVANA-005",
+      "character": "Ravana",
+      "hinglish": "Sita, tumhara inkaar mujhe aur kathor bana raha hai. Tum meri baat kyun nahi samajhti?",
+      "english": "Sita, your inkaar mujhe and kathor banot raha is. you my baat why not samajhti?",
+      "sourcePage": 728,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-RAVANA-006",
+      "character": "Ravana",
+      "hinglish": "Tumhare saamne mera rajya, dhan aur shakti sab hai. Phir bhi tum mujhe sweekar nahi karti.",
+      "english": "youhare saamne my kingdom, dhan and strength all is. again also you mujhe sweekar not karti.",
+      "sourcePage": 729,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-RAVANA-007",
+      "character": "Ravana",
+      "hinglish": "Main tumhe jeet nahi paaya, aur isi baat ne mere vivek ko dhundhla kar diya hai.",
+      "english": "I youhe jeet not paaya, and isi baat ne my vivek ko dhundhla kar diya is.",
+      "sourcePage": 730,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-RAVANA-008",
+      "character": "Ravana",
+      "hinglish": "Mere liye yeh ab keval ichchha nahi rahi; mera ahankaar isse apni haar samajh raha hai.",
+      "english": "for me yeh now only ichchha not rahi; my pride isse one’s own haar samajh raha is.",
+      "sourcePage": 731,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-RAVANA-009",
+      "character": "Ravana",
+      "hinglish": "Vibhishana, tum mujhe dharma sikhaoge? Main Lanka ka samrat hoon.",
+      "english": "Vialsoshanot, you mujhe duty sikhaoge? I Lanka ka samrat am.",
+      "sourcePage": 732,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-RAVANA-010",
+      "character": "Ravana",
+      "hinglish": "Mandodari, tumhara bhay mujhe kamzor nahi karega.",
+      "english": "heartdodari, your bhay mujhe kamzor not karega.",
+      "sourcePage": 733,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-RAVANA-011",
+      "character": "Ravana",
+      "hinglish": "Mujhe pata hai sab mujhe rok rahe hain. Lekin ab peeche hatna meri nazar mein haar hai.",
+      "english": "Mujhe pata is all mujhe rok may remain are. but now peeche hatnot my notzar mein haar is.",
+      "sourcePage": 734,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-RAVANA-012",
+      "character": "Ravana",
+      "hinglish": "Jab darbar mein sab haan kahen, tab sach bolne wala hi sabse bada shatru lagne lagta hai.",
+      "english": "Jnow darbar mein all haan kahen, tnow sach bolne wala hi allse greater shatru lagne lagta is.",
+      "sourcePage": 735,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-RAVANA-013",
+      "character": "Ravana",
+      "hinglish": "Aaj Lanka ka pratyek yoddha apne sankalp ke saath yudh karega.",
+      "english": "today Lanka ka pratyek yoddha one’s own resolve ke together war karega.",
+      "sourcePage": 736,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-RAVANA-014",
+      "character": "Ravana",
+      "hinglish": "Rama ko samajhna hoga ki Lanka tak pahunchna aur Lanka ko jeetna alag baat hai.",
+      "english": "Rama ko to understand will be ki Lanka tak pahunchnot and Lanka ko jeetnot alag baat is.",
+      "sourcePage": 737,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-RAVANA-015",
+      "character": "Ravana",
+      "hinglish": "Mere paas bal hai, astra hain, anubhav hai. Phir bhi man mein yeh ashanti kyun hai?",
+      "english": "my paas bal is, astra are, anubhav is. again also heart mein yeh ashanti why is?",
+      "sourcePage": 738,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-RAVANA-016",
+      "character": "Ravana",
+      "hinglish": "Yeh yudh ab mere nirnay ka parinaam hai. Isse main kisi aur par nahi daal sakta.",
+      "english": "Yeh war now my decision ka parinotam is. Isse I any and par not daal sakta.",
+      "sourcePage": 739,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-RAVANA-017",
+      "character": "Ravana",
+      "hinglish": "Meri vidya ne mujhe uncha uthaya, par mere ahankaar ne mujhe sunna band kar diya.",
+      "english": "my vidya ne mujhe uncha uwasya, par my pride ne mujhe sunnot band kar diya.",
+      "sourcePage": 740,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-RAVANA-018",
+      "character": "Ravana",
+      "hinglish": "Vibhishana ki baat shayad satya thi. Lekin maine apne hi ghar mein satya ke liye jagah nahi chhodi.",
+      "english": "Vialsoshanot ki baat shayad truth was. but Ie one’s own hi ghar mein truth ke liye jagah not chhodi.",
+      "sourcePage": 741,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-RAVANA-019",
+      "character": "Ravana",
+      "hinglish": "Raghava, tum mujhe parajit kar sakte ho, par meri kahani ko samajhna tumhare liye bhi kathin hoga.",
+      "english": "Raghava, you mujhe parajit kar sakte ho, par my kahani ko to understand for you also difficult will be.",
+      "sourcePage": 742,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-RAVANA-020",
+      "character": "Ravana",
+      "hinglish": "Ek raja ka patan us din shuru hota hai jab woh salah ko apmaan samajhne lagta hai.",
+      "english": "Ek raja ka patan us din shuru hota is jnow woh salah ko apmothern samajhne lagta is.",
+      "sourcePage": 743,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-VIBHISHANA-001",
+      "character": "Vibhishana",
+      "hinglish": "Bhai, main tumhara virodhi nahi. Main tumhe us raaste se lautana chahta hoon jo Lanka ko vinash ki taraf le\nja raha hai.",
+      "english": "brother, I your virodhi not. I youhe us raaste se lautanot I wish that which Lanka ko vinotsh ki taraf le ja raha is.",
+      "sourcePage": 745,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-VIBHISHANA-002",
+      "character": "Vibhishana",
+      "hinglish": "Sita ko lauta do. Isse tumhari maryada bhi bachegi aur hamara rajya bhi.",
+      "english": "Sita ko lauta do. Isse your honour also bachegi and our kingdom also.",
+      "sourcePage": 746,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-VIBHISHANA-003",
+      "character": "Vibhishana",
+      "hinglish": "Main tumse prem karta hoon, par tumhare har nirnay ka samarthan nahi kar sakta.",
+      "english": "I youse love karta am, par youhare har decision ka samarwasn not kar sakta.",
+      "sourcePage": 747,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-VIBHISHANA-004",
+      "character": "Vibhishana",
+      "hinglish": "Kabhi-kabhi parivaar se sach kehna hi sabse kathin prem hota hai.",
+      "english": "whenhi-whenhi parivaar se sach kehnot hi allse difficult love hota is.",
+      "sourcePage": 748,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-VIBHISHANA-005",
+      "character": "Vibhishana",
+      "hinglish": "Jab rajya ka niyam hi anyaay ban jaaye, tab chup rehna bhi sahmati jaisa lagta hai.",
+      "english": "Jnow kingdom ka niyam hi anyaay ban jaaye, tnow chup rehnot also sahdo noti jaisa lagta is.",
+      "sourcePage": 749,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-VIBHISHANA-006",
+      "character": "Vibhishana",
+      "hinglish": "Main apne ghar ko chhod raha hoon, par apne dharma ko nahi.",
+      "english": "I one’s own ghar ko chhod raha am, par one’s own duty ko not.",
+      "sourcePage": 750,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-VIBHISHANA-007",
+      "character": "Vibhishana",
+      "hinglish": "Mujhe sharan chahiye, lekin main apna vivek nahi chhodunga.",
+      "english": "Mujhe sharan should, but I one’s own vivek not chhodunga.",
+      "sourcePage": 751,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-VIBHISHANA-008",
+      "character": "Vibhishana",
+      "hinglish": "Mere nirnay se Lanka ko dukh hoga, par shayad isi se uska bhavishya bach sake.",
+      "english": "my decision se Lanka ko sorrow will be, par shayad isi se uska bhavishya bach sake.",
+      "sourcePage": 752,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-VIBHISHANA-009",
+      "character": "Vibhishana",
+      "hinglish": "Rama, main aapke paas vijay ka laabh lene nahi, satya ka saath dene aaya hoon.",
+      "english": "Rama, I youke paas victory ka lanowh lene not, truth ka together dene aaya am.",
+      "sourcePage": 753,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-VIBHISHANA-010",
+      "character": "Vibhishana",
+      "hinglish": "Aap mujhe shanka ki nazar se dekhein, yeh uchit hai. Vishwas samay aur karm se banega.",
+      "english": "you mujhe shanka ki notzar se dekhein, yeh appropriate is. faith time and karm se banega.",
+      "sourcePage": 754,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-VIBHISHANA-011",
+      "character": "Vibhishana",
+      "hinglish": "Main Lanka ki sena, raaste aur rajya ki sthiti ka sach bataunga.",
+      "english": "I Lanka ki senot, raaste and kingdom ki swasti ka sach bataunga.",
+      "sourcePage": 755,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-VIBHISHANA-012",
+      "character": "Vibhishana",
+      "hinglish": "Sharan maangna kamzori nahi, jab man anyaay se inkaar kar raha ho.",
+      "english": "Sharan motherngnot kamzori not, jnow heart anyaay se inkaar kar raha ho.",
+      "sourcePage": 756,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-VIBHISHANA-013",
+      "character": "Vibhishana",
+      "hinglish": "Lanka ke log mere apne hain. Unka dukh mere hriday par bhaar ban kar rahega.",
+      "english": "Lanka ke people my one’s own are. Unka sorrow my heart par bhaar ban kar will reI.",
+      "sourcePage": 757,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-VIBHISHANA-014",
+      "character": "Vibhishana",
+      "hinglish": "Yudh mein vijay paana ek baat hai; uske baad shanti sthapit karna doosri.",
+      "english": "war mein victory paanot ek baat is; uske baad shanti swaspit to do doosri.",
+      "sourcePage": 758,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-VIBHISHANA-015",
+      "character": "Vibhishana",
+      "hinglish": "Ravana ka patan Lanka ke aam logon ka dosh nahi. Unhe nyay milna chahiye.",
+      "english": "Raforesta ka patan Lanka ke aam peopleon ka dosh not. Unhe justice milnot should.",
+      "sourcePage": 759,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-VIBHISHANA-016",
+      "character": "Vibhishana",
+      "hinglish": "Main apne bhai ke viruddh khada hoon, par Lanka ke viruddh nahi.",
+      "english": "I one’s own brother ke viruddh khada am, par Lanka ke viruddh not.",
+      "sourcePage": 760,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-VIBHISHANA-017",
+      "character": "Vibhishana",
+      "hinglish": "Mera rajyabhishek utsav nahi, ek kathin zimmedari ka aarambh hai.",
+      "english": "my kingdomalsoshek utsav not, ek difficult zimmedari ka aarambh is.",
+      "sourcePage": 761,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-VIBHISHANA-018",
+      "character": "Vibhishana",
+      "hinglish": "Lanka ko bhay se nahi, nyay aur vishwas se chalana hoga.",
+      "english": "Lanka ko bhay se not, justice and faith se chalanot will be.",
+      "sourcePage": 762,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-VIBHISHANA-019",
+      "character": "Vibhishana",
+      "hinglish": "Jo galti mere bhai ne ki, usse seekhna hi meri pehli pratigya hogi.",
+      "english": "that which galti my brother ne ki, usse seekhnot hi my pehli pratigya will be.",
+      "sourcePage": 763,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-VIBHISHANA-020",
+      "character": "Vibhishana",
+      "hinglish": "Main chahta hoon ki Lanka ko phir se apne logon par garv ho.",
+      "english": "I I wish ki Lanka ko again se one’s own peopleon par garv ho.",
+      "sourcePage": 764,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-SUGRIVA-001",
+      "character": "Sugriva",
+      "hinglish": "Maine apna ghar aur rajya dono kho diya. Ab har din mujhe apni jaan ka dar rehta hai.",
+      "english": "Ie one’s own ghar and kingdom dono kho diya. now har din mujhe one’s own jaan ka dar rehta is.",
+      "sourcePage": 766,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-SUGRIVA-002",
+      "character": "Sugriva",
+      "hinglish": "Vali ke saamne khade hone ka sahas mujh mein kam pad gaya hai.",
+      "english": "Vali ke saamne khade hone ka courage mujh mein kam pad gaya is.",
+      "sourcePage": 767,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-SUGRIVA-003",
+      "character": "Sugriva",
+      "hinglish": "Main galtiyon se bhara ho sakta hoon, lekin apne mitra ko dhokha nahi dena chahta.",
+      "english": "I galtiyon se bhara ho sakta am, but one’s own mitra ko dhokha not denot chahta.",
+      "sourcePage": 768,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-SUGRIVA-004",
+      "character": "Sugriva",
+      "hinglish": "Mujhe ek aisa saathi chahiye jo meri baat sune aur sach ka saath de.",
+      "english": "Mujhe ek aisa togetheri should that which my baat sune and sach ka together de.",
+      "sourcePage": 769,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-SUGRIVA-005",
+      "character": "Sugriva",
+      "hinglish": "Rama, aapka dukh main samajhta hoon. Main Sita mata ki khoj mein apni sena laga doonga.",
+      "english": "Rama, your sorrow I samajhta am. I Sita mother ki khoj mein one’s own senot laga doonga.",
+      "sourcePage": 770,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-SUGRIVA-006",
+      "character": "Sugriva",
+      "hinglish": "Aaj se hum dono ka sankalp ek hai. Aap meri sahayata karenge, main aapki.",
+      "english": "today se we dono ka resolve ek is. you my sahayata karenge, I your.",
+      "sourcePage": 771,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-SUGRIVA-007",
+      "character": "Sugriva",
+      "hinglish": "Mitrata keval vachan nahi; usse nibhaane ke liye samay par khada hona padta hai.",
+      "english": "Mitrata only vachan not; usse nibhaane ke liye time par khada honot padta is.",
+      "sourcePage": 772,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-SUGRIVA-008",
+      "character": "Sugriva",
+      "hinglish": "Main apne bhay ko peeche chhodkar aapke saath chalunga.",
+      "english": "I one’s own bhay ko peeche chhodkar youke together chalunga.",
+      "sourcePage": 773,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-SUGRIVA-009",
+      "character": "Sugriva",
+      "hinglish": "Mujhe rajya mil gaya, par Vali ke jaane ka dard bhi mere saath hai.",
+      "english": "Mujhe kingdom mil gaya, par Vali ke jaane ka pain also my together is.",
+      "sourcePage": 774,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-SUGRIVA-010",
+      "character": "Sugriva",
+      "hinglish": "Tara aur Angada ka samman aur suraksha meri zimmedari hai.",
+      "english": "Tara and Angada ka respect and suprotection my zimmedari is.",
+      "sourcePage": 775,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-SUGRIVA-011",
+      "character": "Sugriva",
+      "hinglish": "Main apni nayi sthiti ko bhoolunga nahi; mujhe praja aur mitron ke liye kaam karna hai.",
+      "english": "I one’s own notyi swasti ko bhoolunga not; mujhe the people and mitron ke liye kaam must do.",
+      "sourcePage": 776,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-SUGRIVA-012",
+      "character": "Sugriva",
+      "hinglish": "Mera sukh tabhi uchit hoga jab main apna vachan nibhaunga.",
+      "english": "my happiness taalso appropriate will be jnow I one’s own vachan nibhaunga.",
+      "sourcePage": 777,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-SUGRIVA-013",
+      "character": "Sugriva",
+      "hinglish": "Har disha mein khoj dal bhejo. Samay kam hai, lekin umeed abhi zinda hai.",
+      "english": "Har disha mein khoj dal bhethat which. time kam is, but umeed aalso zinda is.",
+      "sourcePage": 778,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-SUGRIVA-014",
+      "character": "Sugriva",
+      "hinglish": "Hanuman par mujhe vishwas hai. Uski buddhi aur sahas hamare liye amulya hain.",
+      "english": "Hanuheart par I believe. Uski buddhi and courage for us amulya are.",
+      "sourcePage": 779,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-SUGRIVA-015",
+      "character": "Sugriva",
+      "hinglish": "Jo bhi soochna mile, use turant jama karo. Kisi dal ko akela mat chhodo.",
+      "english": "that which also soochnot mile, use turant jama karo. any dal ko akela do not chhodo.",
+      "sourcePage": 780,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-SUGRIVA-016",
+      "character": "Sugriva",
+      "hinglish": "Sena ka bal uski sankhya se nahi, uski ekta se banta hai.",
+      "english": "Senot ka bal uski sankhya se not, uski ekta se banta is.",
+      "sourcePage": 781,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-SUGRIVA-017",
+      "character": "Sugriva",
+      "hinglish": "Maine apni galtiyon se seekha hai ki raja ko apne sukh se pehle apne kartavya ko rakhna chahiye.",
+      "english": "Ie one’s own galtiyon se seekha is ki raja ko one’s own happiness se pehle one’s own duty ko rakhnot should.",
+      "sourcePage": 782,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-SUGRIVA-018",
+      "character": "Sugriva",
+      "hinglish": "Angada, tumhara dukh main samajhta hoon. Tumhara bhavishya bhi meri zimmedari hai.",
+      "english": "Angada, your sorrow I samajhta am. your bhavishya also my zimmedari is.",
+      "sourcePage": 783,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-SUGRIVA-019",
+      "character": "Sugriva",
+      "hinglish": "Rama ne mujh par vishwas kiya. Main us vishwas ko kabhi halka nahi hone doonga.",
+      "english": "Rama ne mujh par faith kiya. I us faith ko whenhi halka not hone doonga.",
+      "sourcePage": 784,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-SUGRIVA-020",
+      "character": "Sugriva",
+      "hinglish": "Ab mujhe bhay se nahi, nyay se rajya chalana hai.",
+      "english": "now mujhe bhay se not, justice se kingdom chalanot is.",
+      "sourcePage": 785,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-VALI-001",
+      "character": "Vali",
+      "hinglish": "Kishkindha ka bal kisi ke dar se nahi jhukta. Jo mujhe lalkarega, use mere saamne aana hoga.",
+      "english": "Kishkindha ka bal any ke dar se not jhukta. that which mujhe lalkarega, use my saamne aanot will be.",
+      "sourcePage": 787,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-VALI-002",
+      "character": "Vali",
+      "hinglish": "Sugriva, tum mujhse bachkar kab tak rahoge?",
+      "english": "Sugriva, you mujhse bachkar when tak rahoge?",
+      "sourcePage": 788,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-VALI-003",
+      "character": "Vali",
+      "hinglish": "Maine apni shakti se rajya sambhala hai. Main kisi ki chunauti se peeche nahi hatunga.",
+      "english": "Ie one’s own strength se kingdom sambhala is. I any ki chunotuti se peeche not hatunga.",
+      "sourcePage": 789,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-VALI-004",
+      "character": "Vali",
+      "hinglish": "Yoddha ke liye samman uski sabse badi sampatti hoti hai.",
+      "english": "Yoddha ke liye respect uski allse great sampatti hoti is.",
+      "sourcePage": 790,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-VALI-005",
+      "character": "Vali",
+      "hinglish": "Sugriva, tumne meri baat samjhe bina mujhe apna shatru maan liya.",
+      "english": "Sugriva, youne my baat samjhe without mujhe one’s own shatru mothern liya.",
+      "sourcePage": 791,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-VALI-006",
+      "character": "Vali",
+      "hinglish": "Hamare beech jo hua, uska dard mere andar ab bhi zinda hai.",
+      "english": "Hamare beech that which hua, uska pain my wiwasn now also zinda is.",
+      "sourcePage": 792,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-VALI-007",
+      "character": "Vali",
+      "hinglish": "Bhai ke beech vishwas toot jaaye toh rajya bhi ghar nahi rehta.",
+      "english": "brother ke beech faith toot jaaye then kingdom also ghar not rehta.",
+      "sourcePage": 793,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-VALI-008",
+      "character": "Vali",
+      "hinglish": "Kaash humne apne krodh se pehle ek doosre ki baat suni hoti.",
+      "english": "Kaash wene one’s own anger se pehle ek doosre ki baat suni hoti.",
+      "sourcePage": 794,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-VALI-009",
+      "character": "Vali",
+      "hinglish": "Aaj phir tum mere saamne aaye ho, Sugriva. Is baar tumhara sankalp kya hai?",
+      "english": "today again you my saamne aaye ho, Sugriva. Is baar your resolve what is?",
+      "sourcePage": 795,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-VALI-010",
+      "character": "Vali",
+      "hinglish": "Tumhare saath jo purush khada hai, uska uddeshya mujhe samajhna hoga.",
+      "english": "youhare together that which purush khada is, uska uddeshya mujhe to understand will be.",
+      "sourcePage": 796,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-VALI-011",
+      "character": "Vali",
+      "hinglish": "Mujhe yudh se bhay nahi, par yudh ka niyam sabke liye samaan hona chahiye.",
+      "english": "Mujhe war se bhay not, par war ka niyam allke liye samothern honot should.",
+      "sourcePage": 797,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-VALI-012",
+      "character": "Vali",
+      "hinglish": "Mera prashn hai: kya vijay ka marg bhi nyay se pare ho sakta hai?",
+      "english": "my prashn is: what victory ka path also justice se pare ho sakta is?",
+      "sourcePage": 798,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-VALI-013",
+      "character": "Vali",
+      "hinglish": "Rama, tumne chhipkar baan kyun chalaya? Main tumse is karya ka uttar chahta hoon.",
+      "english": "Rama, youne chhipkar baan why chalaya? I youse is karya ka uttar I wish.",
+      "sourcePage": 799,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-VALI-014",
+      "character": "Vali",
+      "hinglish": "Agar mujhe doshi maana, toh mujhe saamne se dand dena uchit hota.",
+      "english": "if mujhe doshi mothernot, then mujhe saamne se dand denot appropriate hota.",
+      "sourcePage": 800,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-VALI-015",
+      "character": "Vali",
+      "hinglish": "Mere prashn ka uttar do; main apni antim saans tak satya jaana chahta hoon.",
+      "english": "my prashn ka uttar do; I one’s own antim saans tak truth jaanot I wish.",
+      "sourcePage": 801,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-VALI-016",
+      "character": "Vali",
+      "hinglish": "Meri galtiyon ko chhupana mat. Jo hua, uska poora lekha itihaas ko dena.",
+      "english": "my galtiyon ko chhupanot do not. that which hua, uska complete lekha itihaas ko denot.",
+      "sourcePage": 802,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-VALI-017",
+      "character": "Vali",
+      "hinglish": "Angada ko apne dukh ka bojh mat banne dena. Use apni shakti aur vivek se jeene dena.",
+      "english": "Angada ko one’s own sorrow ka bojh do not banne denot. Use one’s own strength and vivek se jeene denot.",
+      "sourcePage": 803,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-VALI-018",
+      "character": "Vali",
+      "hinglish": "Tara, tumhari buddhi aur sahas ka samman hamesha rahega.",
+      "english": "Tara, your buddhi and courage ka respect always will reI.",
+      "sourcePage": 804,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-VALI-019",
+      "character": "Vali",
+      "hinglish": "Meri mrityu ke baad bhi Kishkindha ko apne logon ke liye nyayapurn banana.",
+      "english": "my mrityu ke baad also Kishkindha ko one’s own peopleon ke liye justiceapurn banotnot.",
+      "sourcePage": 805,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-VALI-020",
+      "character": "Vali",
+      "hinglish": "Yoddha ka ant hota hai; uske karmon par prashn jeevit rehte hain.",
+      "english": "Yoddha ka ant hota is; uske karmon par prashn jeevit rehte are.",
+      "sourcePage": 806,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-DASHARATHA-001",
+      "character": "Dasharatha",
+      "hinglish": "Raja hone se pehle main is nagari ka sevak hoon. Praja ka sukh meri pehli chinta hai.",
+      "english": "Raja hone se pehle I is city ka servicek am. the people ka happiness my pehli chinta is.",
+      "sourcePage": 808,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-DASHARATHA-002",
+      "character": "Dasharatha",
+      "hinglish": "Mere mantri mujhe satya batayein, chahe woh sunne mein kathin ho.",
+      "english": "my hearttri mujhe truth batayein, chahe woh sunne mein difficult ho.",
+      "sourcePage": 809,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-DASHARATHA-003",
+      "character": "Dasharatha",
+      "hinglish": "Rajya ki parampara tabhi jeevit rahegi jab hum usmein nyay banaye rakhenge.",
+      "english": "kingdom ki parampara taalso jeevit will reI jnow we usmein justice banotye rakhenge.",
+      "sourcePage": 810,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-DASHARATHA-004",
+      "character": "Dasharatha",
+      "hinglish": "Mujhe apne putron par garv hai; unka charitra hi meri sabse badi sampatti hai.",
+      "english": "Mujhe one’s own putron par garv is; unka charitra hi my allse great sampatti is.",
+      "sourcePage": 811,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-DASHARATHA-005",
+      "character": "Dasharatha",
+      "hinglish": "Rama ko yuvaraj banana mere jeevan ka sabse sukhad nirnay hoga.",
+      "english": "Rama ko yuvaraj banotnot my life ka allse happinessad decision will be.",
+      "sourcePage": 812,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-DASHARATHA-006",
+      "character": "Dasharatha",
+      "hinglish": "Usmein veerta hai, par usse bhi adhik daya aur vivek hai.",
+      "english": "Usmein veerta is, par usse also adhik compassion and vivek is.",
+      "sourcePage": 813,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-DASHARATHA-007",
+      "character": "Dasharatha",
+      "hinglish": "Ayodhya ko aisa raja milega jo praja ko apna parivaar samjhega.",
+      "english": "Ayodhya ko aisa raja milega that which the people ko one’s own parivaar samjhega.",
+      "sourcePage": 814,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-DASHARATHA-008",
+      "character": "Dasharatha",
+      "hinglish": "Aaj main apne putra ko rajya nahi, rajya ki zimmedari saupna chahta hoon.",
+      "english": "today I one’s own son ko kingdom not, kingdom ki zimmedari saupnot I wish.",
+      "sourcePage": 815,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-DASHARATHA-009",
+      "character": "Dasharatha",
+      "hinglish": "Kaikeyi, mujhse kuch bhi maang lo, par Rama ko van mat bhejo.",
+      "english": "Kaikeyi, mujhse kuch also motherng lo, par Rama ko forest do not bhethat which.",
+      "sourcePage": 816,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-DASHARATHA-010",
+      "character": "Dasharatha",
+      "hinglish": "Maine vachan diya tha, lekin aaj us vachan ka daam mera hriday maang raha hai.",
+      "english": "Ie vachan diya was, but today us vachan ka daam my heart motherng raha is.",
+      "sourcePage": 817,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-DASHARATHA-011",
+      "character": "Dasharatha",
+      "hinglish": "Kya ek purana vachan mere jeevan ka sabse bada dukh ban jayega?",
+      "english": "what ek old vachan my life ka allse greater sorrow ban jayega?",
+      "sourcePage": 818,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-DASHARATHA-012",
+      "character": "Dasharatha",
+      "hinglish": "Mujhe apne hi shabdon ne baandh diya hai.",
+      "english": "Mujhe one’s own hi shnowdon ne baandh diya is.",
+      "sourcePage": 819,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-DASHARATHA-013",
+      "character": "Dasharatha",
+      "hinglish": "Rama, tum ja rahe ho aur main tumhe rok bhi nahi sakta. Yeh kaisi rajmaryada hai?",
+      "english": "Rama, you ja may remain ho and I youhe rok also not sakta. Yeh kaisi rajhonour is?",
+      "sourcePage": 820,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-DASHARATHA-014",
+      "character": "Dasharatha",
+      "hinglish": "Mere putra, tumhara dhairya mujhe garv deta hai aur tod bhi deta hai.",
+      "english": "my son, your disrya mujhe garv deta is and tod also deta is.",
+      "sourcePage": 821,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-DASHARATHA-015",
+      "character": "Dasharatha",
+      "hinglish": "Kausalya, main tumhare dukh ka saamna nahi kar paa raha.",
+      "english": "Kausalya, I youhare sorrow ka saamnot not kar paa raha.",
+      "sourcePage": 822,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-DASHARATHA-016",
+      "character": "Dasharatha",
+      "hinglish": "Mere jeevan ki sabse badi haar yeh hai ki main apne bachchon ko ek saath nahi rakh paaya.",
+      "english": "my life ki allse great haar yeh is ki I one’s own bachchon ko ek together not rakh paaya.",
+      "sourcePage": 823,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-DASHARATHA-017",
+      "character": "Dasharatha",
+      "hinglish": "Rama… ek baar phir mujhe putra kehkar bulao.",
+      "english": "Rama… ek baar again mujhe son kehkar bulao.",
+      "sourcePage": 824,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-DASHARATHA-018",
+      "character": "Dasharatha",
+      "hinglish": "Maine rajya ko sambhala, par apne hriday ko nahi sambhal paaya.",
+      "english": "Ie kingdom ko sambhala, par one’s own heart ko not sambhal paaya.",
+      "sourcePage": 825,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-DASHARATHA-019",
+      "character": "Dasharatha",
+      "hinglish": "Mere putron, ek doosre ka saath kabhi mat chhodna.",
+      "english": "my putron, ek doosre ka together whenhi do not chhodnot.",
+      "sourcePage": 826,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-DASHARATHA-020",
+      "character": "Dasharatha",
+      "hinglish": "Meri antim ichchha hai ki Ayodhya mein phir se prem aur shanti aaye.",
+      "english": "my antim ichchha is ki Ayodhya mein again se love and shanti aaye.",
+      "sourcePage": 827,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-KAIKEYI-001",
+      "character": "Kaikeyi",
+      "hinglish": "Rama mujhe apne putra jaisa priya hai. Uski khushi mein hi ghar ki khushi hai.",
+      "english": "Rama mujhe one’s own son jaisa priya is. Uski khushi mein hi ghar ki khushi is.",
+      "sourcePage": 829,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-KAIKEYI-002",
+      "character": "Kaikeyi",
+      "hinglish": "Bharata ke liye mera prem kabhi kam nahi raha, par Rama se mera sneha bhi sach hai.",
+      "english": "Bharata ke liye my love whenhi kam not raha, par Rama se my sneha also sach is.",
+      "sourcePage": 830,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-KAIKEYI-003",
+      "character": "Kaikeyi",
+      "hinglish": "Maine yudh ke samay Dasharatha ka saath diya tha; unka vachan mere liye mahatvapurn hai.",
+      "english": "Ie war ke time Dasharawas ka together diya was; unka vachan for me mahatvapurn is.",
+      "sourcePage": 831,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-KAIKEYI-004",
+      "character": "Kaikeyi",
+      "hinglish": "Kabhi-kabhi mahal ki khamoshi mein bhi anek chintaayein palti hain.",
+      "english": "whenhi-whenhi mahal ki khamoshi mein also anek chintaayein palti are.",
+      "sourcePage": 832,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-KAIKEYI-005",
+      "character": "Kaikeyi",
+      "hinglish": "Tum keh rahi ho ki Bharata ka bhavishya khatre mein hai? Kya maine kuch dekha nahi?",
+      "english": "you keh rahi ho ki Bharata ka bhavishya khatre mein is? what Ie kuch dekha not?",
+      "sourcePage": 833,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-KAIKEYI-006",
+      "character": "Kaikeyi",
+      "hinglish": "Mera man ashant ho raha hai. Kya sach mein mere putra ka adhikaar chhin jayega?",
+      "english": "my heart ashant ho raha is. what sach mein my son ka adhikaar chhin jayega?",
+      "sourcePage": 834,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-KAIKEYI-007",
+      "character": "Kaikeyi",
+      "hinglish": "Main kisi ka bura nahi chahti, par apne putra ke liye chup bhi nahi reh sakti.",
+      "english": "I any ka bura not chahti, par one’s own son ke liye chup also not reh sakti.",
+      "sourcePage": 835,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-KAIKEYI-008",
+      "character": "Kaikeyi",
+      "hinglish": "Mujhe batao, main apne bhay ko kaise samjhun?",
+      "english": "Mujhe batao, I one’s own bhay ko how samjhun?",
+      "sourcePage": 836,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-KAIKEYI-009",
+      "character": "Kaikeyi",
+      "hinglish": "Maharaj, aapne mujhe do var dene ka vachan diya tha. Aaj main unhe maangti hoon.",
+      "english": "Your Majesty, aone’s own mujhe do var dene ka vachan diya was. today I unhe motherngti am.",
+      "sourcePage": 837,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-KAIKEYI-010",
+      "character": "Kaikeyi",
+      "hinglish": "Bharata ko rajya mile aur Rama chaudah varsh van mein rahein.",
+      "english": "Bharata ko kingdom mile and Rama chaudah varsh forest mein may remainin.",
+      "sourcePage": 838,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-KAIKEYI-011",
+      "character": "Kaikeyi",
+      "hinglish": "Main apne nirnay se peeche nahi hatungi—chahe iska dard mujhe baad mein samajh aaye.",
+      "english": "I one’s own decision se peeche not hatungi—chahe iska pain mujhe baad mein samajh aaye.",
+      "sourcePage": 839,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-KAIKEYI-012",
+      "character": "Kaikeyi",
+      "hinglish": "Mujhe lagta hai main apne putra ko surakshit kar rahi hoon.",
+      "english": "Mujhe lagta is I one’s own son ko surakshit kar rahi am.",
+      "sourcePage": 840,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-KAIKEYI-013",
+      "character": "Kaikeyi",
+      "hinglish": "Bharata, maine tumhare liye yeh sab kiya. Tum mujhe samajh kyun nahi rahe?",
+      "english": "Bharata, Ie for you yeh all kiya. you mujhe samajh why not may remain?",
+      "sourcePage": 841,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-KAIKEYI-014",
+      "character": "Kaikeyi",
+      "hinglish": "Tumhara krodh mujhe chot pahunchata hai, par shayad mujhe tumhara dard pehle samajhna chahiye tha.",
+      "english": "your anger mujhe chot pahunchata is, par shayad mujhe your pain pehle to understand should was.",
+      "sourcePage": 842,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-KAIKEYI-015",
+      "character": "Kaikeyi",
+      "hinglish": "Maine jo chaha tha, uska parinaam yeh hoga, maine socha nahi tha.",
+      "english": "Ie that which chaha was, uska parinotam yeh will be, Ie socha not was.",
+      "sourcePage": 843,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-KAIKEYI-016",
+      "character": "Kaikeyi",
+      "hinglish": "Kya main apne hi parivaar se door ho gayi hoon?",
+      "english": "what I one’s own hi parivaar se door ho gayi am?",
+      "sourcePage": 844,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-KAIKEYI-017",
+      "character": "Kaikeyi",
+      "hinglish": "Mere nirnay ne mere pati ko mujhse door kar diya aur putra ko bhi.",
+      "english": "my decision ne my pati ko mujhse door kar diya and son ko also.",
+      "sourcePage": 845,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-KAIKEYI-018",
+      "character": "Kaikeyi",
+      "hinglish": "Rama ne mujhe dosh dene ke bajay maryada dikhayi. Main us nazar ka saamna kaise karun?",
+      "english": "Rama ne mujhe dosh dene ke bajay honour dikhayi. I us notzar ka saamnot how karun?",
+      "sourcePage": 846,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-KAIKEYI-019",
+      "character": "Kaikeyi",
+      "hinglish": "Bharata ka tyag mere ahankaar ko aaina dikha raha hai.",
+      "english": "Bharata ka tyag my pride ko aainot dikha raha is.",
+      "sourcePage": 847,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-KAIKEYI-020",
+      "character": "Kaikeyi",
+      "hinglish": "Main apne karmon ka parinaam sweekar karungi.",
+      "english": "I one’s own karmon ka parinotam sweekar I will do.",
+      "sourcePage": 848,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-JATAYU-001",
+      "character": "Jatayu",
+      "hinglish": "Is van mein aane wale har atithi ka samman hona chahiye. Main is bhoomi ka purana rakshak hoon.",
+      "english": "Is forest mein aane wale har atiwas ka respect honot should. I is bhoomi ka old protectionk am.",
+      "sourcePage": 850,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-JATAYU-002",
+      "character": "Jatayu",
+      "hinglish": "Dasharatha mere mitra the. Unke putron ko main apne parivaar ki tarah dekhta hoon.",
+      "english": "Dasharawas my mitra the. Unke putron ko I one’s own parivaar ki tarah dekhta am.",
+      "sourcePage": 851,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-JATAYU-003",
+      "character": "Jatayu",
+      "hinglish": "Raghunandan, van mein saavdhani rakhna. Sundarta ke peeche kabhi-kabhi sankat chhupa hota hai.",
+      "english": "Raghunotndan, forest mein saavdhani rakhnot. Sundarta ke peeche whenhi-whenhi sankat chhupa hota is.",
+      "sourcePage": 852,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-JATAYU-004",
+      "character": "Jatayu",
+      "hinglish": "Mere pankh vriddh ho gaye honge, par mera kartavya abhi jeevit hai.",
+      "english": "my pankh vriddh ho gaye honge, par my duty aalso jeevit is.",
+      "sourcePage": 853,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-JATAYU-005",
+      "character": "Jatayu",
+      "hinglish": "Ravana, ruk ja! Ek nari ko uski ichchha ke viruddh le jaana veerta nahi, adharm hai.",
+      "english": "Raforesta, ruk ja! Ek notri ko uski ichchha ke viruddh le jaanot veerta not, unrighteousness is.",
+      "sourcePage": 854,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-JATAYU-006",
+      "character": "Jatayu",
+      "hinglish": "Sita mata, sahas rakhiye. Jab tak main jeevit hoon, yeh anyaay bina pratirodh nahi guzrega.",
+      "english": "Sita mother, courage rakhiye. Jnow tak I jeevit am, yeh anyaay without pratirodh not guzrega.",
+      "sourcePage": 855,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-JATAYU-007",
+      "character": "Jatayu",
+      "hinglish": "Mere sharir mein pehle jaisa bal nahi, par aaj mera hriday poori shakti se lad raha hai.",
+      "english": "my sharir mein pehle jaisa bal not, par today my heart poori strength se lad raha is.",
+      "sourcePage": 856,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-JATAYU-008",
+      "character": "Jatayu",
+      "hinglish": "Main tumhe aage nahi jaane doonga!",
+      "english": "I youhe aage not jaane doonga!",
+      "sourcePage": 857,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-JATAYU-009",
+      "character": "Jatayu",
+      "hinglish": "Mere pankh toot sakte hain, par mera sankalp nahi.",
+      "english": "my pankh toot sakte are, par my resolve not.",
+      "sourcePage": 858,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-JATAYU-010",
+      "character": "Jatayu",
+      "hinglish": "Rama… Sita ko dakshin disha mein le gaya hai. Maine apni poori shakti se roka.",
+      "english": "Rama… Sita ko dakshin disha mein le gaya is. Ie one’s own poori strength se roka.",
+      "sourcePage": 859,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-JATAYU-011",
+      "character": "Jatayu",
+      "hinglish": "Mujhe khed hai ki main unhe bacha nahi paaya. Lekin maine apna kartavya nahi chhoda.",
+      "english": "Mujhe khed is ki I unhe bacha not paaya. but Ie one’s own duty not chhoda.",
+      "sourcePage": 860,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-JATAYU-012",
+      "character": "Jatayu",
+      "hinglish": "Mere mitra Dasharatha ke putra, ab yeh sandesh tum tak pahunchana hi meri antim seva hai.",
+      "english": "my mitra Dasharawas ke son, now yeh sandesh you tak pahunchanot hi my antim service is.",
+      "sourcePage": 861,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-JATAYU-013",
+      "character": "Jatayu",
+      "hinglish": "Raghava, apne aap ko dosh mat do. Tumhe sach batana mera kartavya tha.",
+      "english": "Raghava, one’s own you ko dosh do not do. youhe sach batanot my duty was.",
+      "sourcePage": 862,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-JATAYU-014",
+      "character": "Jatayu",
+      "hinglish": "Sita mata ka sahas tumhe aage badhne ka bal dega.",
+      "english": "Sita mother ka courage youhe aage badhne ka bal dega.",
+      "sourcePage": 863,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-JATAYU-015",
+      "character": "Jatayu",
+      "hinglish": "Mujhe tumhara aadar aur sneha mil gaya; ab mera man shaant hai.",
+      "english": "Mujhe your aadar and sneha mil gaya; now my heart shaant is.",
+      "sourcePage": 864,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-JATAYU-016",
+      "character": "Jatayu",
+      "hinglish": "Mere praan ja rahe hain, par mera vishwas tumhare saath rahega.",
+      "english": "my praan ja may remain are, par my faith youhare together will reI.",
+      "sourcePage": 865,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-JATAYU-017",
+      "character": "Jatayu",
+      "hinglish": "Van ke pakshi aur praani bhi dharma ko samajhte hain—raksha karna hi jeevan ka samman hai.",
+      "english": "forest ke pakshi and praani also duty ko samajhte are—protection to do hi life ka respect is.",
+      "sourcePage": 866,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-JATAYU-018",
+      "character": "Jatayu",
+      "hinglish": "Jo kamzor ki raksha kare, wahi sachcha balwaan hai.",
+      "english": "that which kamzor ki protection kare, wahi sachcha balwaan is.",
+      "sourcePage": 867,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-JATAYU-019",
+      "character": "Jatayu",
+      "hinglish": "Mera naam yaad rahe ya na rahe, anyaay ke saamne khade rehna yaad rakhna.",
+      "english": "my notam should remember ya not may remain, anyaay ke saamne khade rehnot yaad rakhnot.",
+      "sourcePage": 868,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-JATAYU-020",
+      "character": "Jatayu",
+      "hinglish": "Rama, apni daya ko kabhi apni shakti se alag mat hone dena.",
+      "english": "Rama, one’s own compassion ko whenhi one’s own strength se alag do not hone denot.",
+      "sourcePage": 869,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-LAVA-001",
+      "character": "Lava",
+      "hinglish": "Guruvar, har shlok mein ek nayi baat chhupi hai. Kya hum is katha ko poora samajh paayenge?",
+      "english": "Guruvar, har shlok mein ek notyi baat chhupi is. what we is kawas ko complete samajh paayenge?",
+      "sourcePage": 871,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-LAVA-002",
+      "character": "Lava",
+      "hinglish": "Maa kehti hain ki pehle suno, phir bolo. Main har shabd ka arth samajhna chahta hoon.",
+      "english": "mother kehti are ki pehle suno, again bolo. I har shnowd ka arth to understand I wish.",
+      "sourcePage": 872,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-LAVA-003",
+      "character": "Lava",
+      "hinglish": "Kusha, tum sur pakdo; main chhand ko yaad karta hoon.",
+      "english": "Kusha, you sur pakdo; I chhand ko yaad karta am.",
+      "sourcePage": 873,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-LAVA-004",
+      "character": "Lava",
+      "hinglish": "Katha gaana bhi ek zimmedari hai. Galat arth nahi pahunchna chahiye.",
+      "english": "Kawas gaanot also ek zimmedari is. Galat arth not pahunchnot should.",
+      "sourcePage": 874,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-LAVA-005",
+      "character": "Lava",
+      "hinglish": "Kusha, hum dono alag soch sakte hain, par hamara lakshya ek hi rehna chahiye.",
+      "english": "Kusha, we dono alag soch sakte are, par our lakshya ek hi rehnot should.",
+      "sourcePage": 875,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-LAVA-006",
+      "character": "Lava",
+      "hinglish": "Main pehle prashn poochunga; tum uska uttar dhairya se sunna.",
+      "english": "I pehle prashn poochunga; you uska uttar disrya se sunnot.",
+      "sourcePage": 876,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-LAVA-007",
+      "character": "Lava",
+      "hinglish": "Agar main galti karun toh mujhe rokna. Bhai ka kaam sirf saath dena nahi, sudharna bhi hai.",
+      "english": "if I galti karun then mujhe roknot. brother ka kaam only together denot not, sudharnot also is.",
+      "sourcePage": 877,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-LAVA-008",
+      "character": "Lava",
+      "hinglish": "Hum ek doosre ki shakti hain, muqabla nahi.",
+      "english": "we ek doosre ki strength are, muqnowla not.",
+      "sourcePage": 878,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-LAVA-009",
+      "character": "Lava",
+      "hinglish": "Yeh ashva kis adhikaar se hamare van mein aaya hai? Humein iska arth samajhna hoga.",
+      "english": "Yeh ashva kis adhikaar se hamare forest mein aaya is? weein iska arth to understand will be.",
+      "sourcePage": 879,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-LAVA-010",
+      "character": "Lava",
+      "hinglish": "Hum kisi se yudh nahi chahte, par bina jaane kisi daave ko sweekar bhi nahi karenge.",
+      "english": "we any se war not chahte, par without jaane any daave ko sweekar also not karenge.",
+      "sourcePage": 880,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-LAVA-011",
+      "character": "Lava",
+      "hinglish": "Aap apna parichay dijiye. Hum maryada se baat karna chahte hain.",
+      "english": "you one’s own parichay dijiye. we honour se baat to do chahte are.",
+      "sourcePage": 881,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-LAVA-012",
+      "character": "Lava",
+      "hinglish": "Sahas ka matlab pehle prashn karna bhi hota hai.",
+      "english": "courage ka do notlnow pehle prashn to do also hota is.",
+      "sourcePage": 882,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-LAVA-013",
+      "character": "Lava",
+      "hinglish": "Aaj hum jis sabha mein gaayenge, wahan har shabd ko satya ke saath rakhna hai.",
+      "english": "today we jis allha mein gaayenge, wahan har shnowd ko truth ke together rakhnot is.",
+      "sourcePage": 883,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-LAVA-014",
+      "character": "Lava",
+      "hinglish": "Yeh katha dukh aur vijay dono ko yaad rakhti hai.",
+      "english": "Yeh kawas sorrow and victory dono ko yaad rakhti is.",
+      "sourcePage": 884,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-LAVA-015",
+      "character": "Lava",
+      "hinglish": "Rama ki kahani gaate hue mujhe lagta hai jaise main kisi anjaan apne ko yaad kar raha hoon.",
+      "english": "Rama ki kahani gaate hue mujhe lagta is jaise I any anjaan one’s own ko yaad kar raha am.",
+      "sourcePage": 885,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-LAVA-016",
+      "character": "Lava",
+      "hinglish": "Kusha, aaj hamari awaaz sach ko chhoo paaye, bas yahi ichchha hai.",
+      "english": "Kusha, today our awaaz sach ko chhoo paaye, bas yahi ichchha is.",
+      "sourcePage": 886,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-LAVA-017",
+      "character": "Lava",
+      "hinglish": "Aapki aankhon mein jo dard hai, use dekhkar mera man kuch kehna chahta hai.",
+      "english": "your aankhon mein that which pain is, use dekhkar my heart kuch kehnot chahta is.",
+      "sourcePage": 887,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-LAVA-018",
+      "character": "Lava",
+      "hinglish": "Hum apni maa ka samman sabse pehle rakhenge. Sach ko dhairya se samajhna hoga.",
+      "english": "we one’s own mother ka respect allse pehle rakhenge. Sach ko disrya se to understand will be.",
+      "sourcePage": 888,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-LAVA-019",
+      "character": "Lava",
+      "hinglish": "Humara janm jo bhi ho, hum apne karm se apni pehchaan banayenge.",
+      "english": "weara janm that which also ho, we one’s own karm se one’s own pehchaan banotyenge.",
+      "sourcePage": 889,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-LAVA-020",
+      "character": "Lava",
+      "hinglish": "Katha ne humein sikhaya hai ki satya se bhaagna nahi chahiye.",
+      "english": "Kawas ne weein sikhaya is ki truth se bhaagnot not should.",
+      "sourcePage": 890,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-KUSHA-001",
+      "character": "Kusha",
+      "hinglish": "Guruvar, shabd ka uchcharan hi nahi, uska bhaav bhi samajhna chahiye.",
+      "english": "Guruvar, shnowd ka uchcharan hi not, uska bhaav also to understand should.",
+      "sourcePage": 892,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-KUSHA-002",
+      "character": "Kusha",
+      "hinglish": "Lava, jaldi mat karo. Chhand ka santulan bana rahe toh katha ka arth bhi saaf rahega.",
+      "english": "Lava, jaldi do not karo. Chhand ka santulan banot may remain then kawas ka arth also saaf will reI.",
+      "sourcePage": 893,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-KUSHA-003",
+      "character": "Kusha",
+      "hinglish": "Maa kehti hain ki shakti se pehle vivek ko jagao.",
+      "english": "mother kehti are ki strength se pehle vivek ko jagao.",
+      "sourcePage": 894,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-KUSHA-004",
+      "character": "Kusha",
+      "hinglish": "Abhyas mein dhairya rakho; ek din mein koi kala poori nahi hoti.",
+      "english": "nowhyas mein disrya rakho; ek din mein anyone tomorrowa poori not hoti.",
+      "sourcePage": 895,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-KUSHA-005",
+      "character": "Kusha",
+      "hinglish": "Lava, tumhara sahas mujhe prerit karta hai. Main tumhe rokta hoon kyunki main tumhari raksha chahta\nhoon.",
+      "english": "Lava, your courage mujhe prerit karta is. I youhe rokta am because I your protection I wish.",
+      "sourcePage": 896,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-KUSHA-006",
+      "character": "Kusha",
+      "hinglish": "Hum alag hain, isi liye ek doosre ko poora karte hain.",
+      "english": "we alag are, isi liye ek doosre ko complete karte are.",
+      "sourcePage": 897,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-KUSHA-007",
+      "character": "Kusha",
+      "hinglish": "Jab tum bol rahe ho, main sununga. Jab main soch raha hoon, tum mujhe samay dena.",
+      "english": "Jnow you bol may remain ho, I sununga. Jnow I soch raha am, you mujhe time denot.",
+      "sourcePage": 898,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-KUSHA-008",
+      "character": "Kusha",
+      "hinglish": "Bhai, hum dono ko apni maa ke sanskaar yaad rakhne hain.",
+      "english": "brother, we dono ko one’s own mother ke sanskaar yaad rakhne are.",
+      "sourcePage": 899,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-KUSHA-009",
+      "character": "Kusha",
+      "hinglish": "Yeh ashva kisi raja ka ho sakta hai, lekin van ke niyam samajhna bhi zaroori hai.",
+      "english": "Yeh ashva any raja ka ho sakta is, but forest ke niyam to understand also zaroori is.",
+      "sourcePage": 900,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-KUSHA-010",
+      "character": "Kusha",
+      "hinglish": "Hum bina wajah bal ka prayog nahi karenge. Pehle prashn, phir nirnay.",
+      "english": "we without wajah bal ka prayog not karenge. Pehle prashn, again decision.",
+      "sourcePage": 901,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-KUSHA-011",
+      "character": "Kusha",
+      "hinglish": "Yadi sena ham par aakraman karegi, toh hum apni raksha karenge.",
+      "english": "Yadi senot ham par aakraheart karegi, then we one’s own protection karenge.",
+      "sourcePage": 902,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-KUSHA-012",
+      "character": "Kusha",
+      "hinglish": "Sahi kaam karne ke liye kabhi-kabhi bade logon se bhi prashn karna padta hai.",
+      "english": "right kaam karne ke liye whenhi-whenhi bade peopleon se also prashn to do padta is.",
+      "sourcePage": 903,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-KUSHA-013",
+      "character": "Kusha",
+      "hinglish": "Hum apni katha ko gaayenge, lekin kisi ka apmaan karne ke liye nahi.",
+      "english": "we one’s own kawas ko gaayenge, but any ka apmothern karne ke liye not.",
+      "sourcePage": 904,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-KUSHA-014",
+      "character": "Kusha",
+      "hinglish": "Har charitra ke karm ka apna parinaam hai. Katha ko poora sunna hoga.",
+      "english": "Har charitra ke karm ka one’s own parinotam is. Kawas ko complete sunnot will be.",
+      "sourcePage": 905,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-KUSHA-015",
+      "character": "Kusha",
+      "hinglish": "Rama ki aankhon mein pehchaan ka dard hai. Shayad is katha ka sambandh unse gehra hai.",
+      "english": "Rama ki aankhon mein pehchaan ka pain is. Shayad is kawas ka sambandh unse gehra is.",
+      "sourcePage": 906,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-KUSHA-016",
+      "character": "Kusha",
+      "hinglish": "Lava, aaj hum sach ko chhupayenge nahi, par usse kathor bhi nahi banayenge.",
+      "english": "Lava, today we sach ko chhupayenge not, par usse kathor also not banotyenge.",
+      "sourcePage": 907,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-KUSHA-017",
+      "character": "Kusha",
+      "hinglish": "Maa ka samman hamare liye kisi bhi rajya se bada hai.",
+      "english": "mother ka respect for us any also kingdom se greater is.",
+      "sourcePage": 908,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-KUSHA-018",
+      "character": "Kusha",
+      "hinglish": "Hum apni pehchaan jaanenge, lekin apni vinamrata nahi chhodenge.",
+      "english": "we one’s own pehchaan jaanenge, but one’s own vinotmrata not chhodenge.",
+      "sourcePage": 909,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-KUSHA-019",
+      "character": "Kusha",
+      "hinglish": "Jo vyakti apni galti sweekar kar sakta hai, wahi badal sakta hai.",
+      "english": "that which vyakti one’s own galti sweekar kar sakta is, wahi greaterl sakta is.",
+      "sourcePage": 910,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-KUSHA-020",
+      "character": "Kusha",
+      "hinglish": "Hamari katha abhi poori nahi hui. Iska arth humein jeevan bhar samajhna hoga.",
+      "english": "our kawas aalso poori not hui. Iska arth weein life bhar to understand will be.",
+      "sourcePage": 911,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-SHATRUGHNA-001",
+      "character": "Shatrughna",
+      "hinglish": "Bharata bhaiya, aap akela bojh mat uthaiye. Main aapke saath hoon.",
+      "english": "Bharata elder brother, you akela bojh do not utisye. I youke together am.",
+      "sourcePage": 913,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-SHATRUGHNA-002",
+      "character": "Shatrughna",
+      "hinglish": "Maaon ka dukh hum sabka dukh hai. Humein ek doosre ko sambhalna hoga.",
+      "english": "motheron ka sorrow we allka sorrow is. weein ek doosre ko sambhalnot will be.",
+      "sourcePage": 914,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-SHATRUGHNA-003",
+      "character": "Shatrughna",
+      "hinglish": "Rama bhaiya ke vachan ka samman karna hum sabka kartavya hai.",
+      "english": "Rama elder brother ke vachan ka respect to do we allka duty is.",
+      "sourcePage": 915,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-SHATRUGHNA-004",
+      "character": "Shatrughna",
+      "hinglish": "Main shor nahi machaunga, par zaroorat padne par peeche bhi nahi hatunga.",
+      "english": "I shor not machaunga, par zaroorat padne par peeche also not hatunga.",
+      "sourcePage": 916,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-SHATRUGHNA-005",
+      "character": "Shatrughna",
+      "hinglish": "Bharata bhaiya, krodh mein liya nirnay kal aur bada dukh de sakta hai.",
+      "english": "Bharata elder brother, anger mein liya decision tomorrow and greater sorrow de sakta is.",
+      "sourcePage": 917,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-SHATRUGHNA-006",
+      "character": "Shatrughna",
+      "hinglish": "Mujhe bhi Kaikeyi ke nirnay se peeda hai, par humein parivaar ko tootne nahi dena.",
+      "english": "Mujhe also Kaikeyi ke decision se peeda is, par weein parivaar ko tootne not denot.",
+      "sourcePage": 918,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-SHATRUGHNA-007",
+      "character": "Shatrughna",
+      "hinglish": "Abhi humein praja aur pita ke antim sanskaar ki zimmedari sambhalni hai.",
+      "english": "Aalso weein the people and father ke antim sanskaar ki zimmedari sambhalni is.",
+      "sourcePage": 919,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-SHATRUGHNA-008",
+      "character": "Shatrughna",
+      "hinglish": "Sahi samay par chup rehna bhi kabhi-kabhi sahas hota hai.",
+      "english": "right time par chup rehnot also whenhi-whenhi courage hota is.",
+      "sourcePage": 920,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-SHATRUGHNA-009",
+      "character": "Shatrughna",
+      "hinglish": "Rajya ke kaam rukne nahi chahiye. Har nagrik ko apni baat rakhne ka avsar mile.",
+      "english": "kingdom ke kaam rukne not should. Har notgrik ko one’s own baat rakhne ka avsar mile.",
+      "sourcePage": 921,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-SHATRUGHNA-010",
+      "character": "Shatrughna",
+      "hinglish": "Bharata bhaiya ka nirnay hi hamara marg hoga, lekin praja ki zaroorat sabse pehle hai.",
+      "english": "Bharata elder brother ka decision hi our path will be, but the people ki zaroorat allse pehle is.",
+      "sourcePage": 922,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-SHATRUGHNA-011",
+      "character": "Shatrughna",
+      "hinglish": "Nyay ka darwaza sabke liye ek jaisa khula rehna chahiye.",
+      "english": "justice ka darwaza allke liye ek jaisa khula rehnot should.",
+      "sourcePage": 923,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-SHATRUGHNA-012",
+      "character": "Shatrughna",
+      "hinglish": "Main vyavastha sambhalunga, aap apne man ko sthir rakhiye.",
+      "english": "I vyavaswas sambhalunga, you one’s own heart ko swasr rakhiye.",
+      "sourcePage": 924,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-SHATRUGHNA-013",
+      "character": "Shatrughna",
+      "hinglish": "Jab parivaar aur rajya dono sankat mein hon, toh har vyakti ko apna kartavya samajhna padta hai.",
+      "english": "Jnow parivaar and kingdom dono sankat mein hon, then har vyakti ko one’s own duty to understand padta is.",
+      "sourcePage": 925,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-SHATRUGHNA-014",
+      "character": "Shatrughna",
+      "hinglish": "Sena ko spasht aadesh do. Avyavastha se nirdosh logon ko nuksaan hota hai.",
+      "english": "Senot ko spasht aadesh do. Avyavaswas se nirdosh peopleon ko nuksaan hota is.",
+      "sourcePage": 926,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-SHATRUGHNA-015",
+      "character": "Shatrughna",
+      "hinglish": "Main apne bhaiyon ke saath khada hoon, lekin vivek ke saath.",
+      "english": "I one’s own brotheryon ke together khada am, but vivek ke together.",
+      "sourcePage": 927,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-SHATRUGHNA-016",
+      "character": "Shatrughna",
+      "hinglish": "Vijay ke baad sabse pehle ghayalon aur parivaaron ki dekhbhaal karo.",
+      "english": "Even after victory allse pehle ghayalon and parivaaron ki dekhbhaal karo.",
+      "sourcePage": 928,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-SHATRUGHNA-017",
+      "character": "Shatrughna",
+      "hinglish": "Har vyakti ko apni jagah se parivaar ko sambhalna hota hai. Mera kaam wahi hai.",
+      "english": "Har vyakti ko one’s own jagah se parivaar ko sambhalnot hota is. my kaam wahi is.",
+      "sourcePage": 929,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-SHATRUGHNA-018",
+      "character": "Shatrughna",
+      "hinglish": "Main apne bhaiyon ke saamne kam bolta hoon, kyunki unka dard samajhne ki koshish karta hoon.",
+      "english": "I one’s own brotheryon ke saamne kam bolta am, because unka pain samajhne ki koshish karta am.",
+      "sourcePage": 930,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-SHATRUGHNA-019",
+      "character": "Shatrughna",
+      "hinglish": "Maa Sumitra ne humein seva aur sanyam sikhaya hai.",
+      "english": "mother Sumitra ne weein service and restraint sikhaya is.",
+      "sourcePage": 931,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-SHATRUGHNA-020",
+      "character": "Shatrughna",
+      "hinglish": "Mujhe samman nahi chahiye. Bas itna ki hum sab apne kartavya se na haten.",
+      "english": "Mujhe respect not should. Bas itnot ki we all one’s own duty se not haten.",
+      "sourcePage": 932,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-MANDODARI-001",
+      "character": "Mandodari",
+      "hinglish": "Swami, aapke saamne satya bolne ka sahas main isliye karti hoon kyunki main Lanka se prem karti hoon.",
+      "english": "Swami, youke saamne truth bolne ka courage I therefore karti am because I Lanka se love karti am.",
+      "sourcePage": 934,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-MANDODARI-002",
+      "character": "Mandodari",
+      "hinglish": "Sita ko lauta dijiye. Ek nirnay ke kaaran poori nagari ko dukh mein mat dhakeliye.",
+      "english": "Sita ko lauta dijiye. Ek decision ke kaaran poori city ko sorrow mein do not dhakeliye.",
+      "sourcePage": 935,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-MANDODARI-003",
+      "character": "Mandodari",
+      "hinglish": "Vijay ka ghamand aapko un logon ki aawaz se door kar raha hai jo aapka bhala chahte hain.",
+      "english": "victory ka ghaheartd youko un peopleon ki aawaz se door kar raha is that which your bhala chahte are.",
+      "sourcePage": 936,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-MANDODARI-004",
+      "character": "Mandodari",
+      "hinglish": "Aapki vidya aur shakti ka samman tabhi hoga jab aap apne vivek ko bhi sunenge.",
+      "english": "your vidya and strength ka respect taalso will be jnow you one’s own vivek ko also sunenge.",
+      "sourcePage": 937,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-MANDODARI-005",
+      "character": "Mandodari",
+      "hinglish": "Lanka ki deewarein majboot hain, par nagar ka bhavishya sirf deewaron se surakshit nahi hota.",
+      "english": "Lanka ki deewarein majboot are, par city ka bhavishya only deewaron se surakshit not hota.",
+      "sourcePage": 938,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-MANDODARI-006",
+      "character": "Mandodari",
+      "hinglish": "Mujhe apne logon ki chinta hai. Yudh mein unka kya dosh?",
+      "english": "Mujhe one’s own peopleon ki chinta is. war mein unka what dosh?",
+      "sourcePage": 939,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-MANDODARI-007",
+      "character": "Mandodari",
+      "hinglish": "Raja ka ahankaar jab praja ka dukh na dekhe, tab rajya kamzor ho jaata hai.",
+      "english": "Raja ka pride jnow the people ka sorrow not dekhe, tnow kingdom kamzor ho jaata is.",
+      "sourcePage": 940,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-MANDODARI-008",
+      "character": "Mandodari",
+      "hinglish": "Abhi bhi ek marg hai—Sita ko samman ke saath wapas bhej dijiye.",
+      "english": "Aalso also ek path is—Sita ko respect ke together wapas bhej dijiye.",
+      "sourcePage": 941,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-MANDODARI-009",
+      "character": "Mandodari",
+      "hinglish": "Har din Lanka se kisi maa, patni ya bachche ka sahara chhin raha hai.",
+      "english": "Har din Lanka se any mother, patni ya bachche ka sahara chhin raha is.",
+      "sourcePage": 942,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-MANDODARI-010",
+      "character": "Mandodari",
+      "hinglish": "Yeh vijay ka utsav nahi. Yeh hamare nirnay ka kathin parinaam hai.",
+      "english": "Yeh victory ka utsav not. Yeh hamare decision ka difficult parinotam is.",
+      "sourcePage": 943,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-MANDODARI-011",
+      "character": "Mandodari",
+      "hinglish": "Ravana, tumhare veer putra aur yoddha apne praan de rahe hain. Kya tum is dard ko dekh rahe ho?",
+      "english": "Raforesta, youhare veer son and yoddha one’s own praan de may remain are. what you is pain ko dekh may remain ho?",
+      "sourcePage": 944,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-MANDODARI-012",
+      "character": "Mandodari",
+      "hinglish": "Mujhe dar hai ki tum apni hi nagari ko pehchaan nahi paoge.",
+      "english": "I fear ki you one’s own hi city ko pehchaan not paoge.",
+      "sourcePage": 945,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-MANDODARI-013",
+      "character": "Mandodari",
+      "hinglish": "Maine tumhe roka tha, par ab shok ke alawa kuch nahi bacha.",
+      "english": "Ie youhe roka was, par now shok ke alawa kuch not bacha.",
+      "sourcePage": 946,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-MANDODARI-014",
+      "character": "Mandodari",
+      "hinglish": "Vibhishana, Lanka ke logon ko sambhalna. Unhe dushman samajhkar dandit mat karna.",
+      "english": "Vialsoshanot, Lanka ke peopleon ko sambhalnot. Unhe dushheart samajhkar dandit do not to do.",
+      "sourcePage": 947,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-MANDODARI-015",
+      "character": "Mandodari",
+      "hinglish": "Jo ghar toot gaya, use nyay aur karuna se hi dobara banaya ja sakta hai.",
+      "english": "that which ghar toot gaya, use justice and compassion se hi dobara banew ja sakta is.",
+      "sourcePage": 948,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-MANDODARI-016",
+      "character": "Mandodari",
+      "hinglish": "Aaj main apne pati ka shok mana rahi hoon, par Lanka ke bhavishya ke liye bhi khadi rahungi.",
+      "english": "today I one’s own pati ka shok hearta rahi am, par Lanka ke bhavishya ke liye also khadi rahungi.",
+      "sourcePage": 949,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-MANDODARI-017",
+      "character": "Mandodari",
+      "hinglish": "Ek rani ka kaam keval rajya ka vaibhav dekhna nahi; uske logon ka dard samajhna bhi hai.",
+      "english": "Ek rani ka kaam only The kingdom’s splendour dekhnot not; uske peopleon ka pain to understand also is.",
+      "sourcePage": 950,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-MANDODARI-018",
+      "character": "Mandodari",
+      "hinglish": "Shakti ke saath salah sunne ka sahas bhi hona chahiye.",
+      "english": "strength ke together salah sunne ka courage also honot should.",
+      "sourcePage": 951,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-MANDODARI-019",
+      "character": "Mandodari",
+      "hinglish": "Aane wali peedhi ko yeh yaad rahe ki ahankaar rajya ko andar se kha jaata hai.",
+      "english": "the coming generations ko yeh should remember ki pride kingdom ko wiwasn se kha jaata is.",
+      "sourcePage": 952,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    },
+    {
+      "id": "DB-MANDODARI-020",
+      "character": "Mandodari",
+      "hinglish": "Lanka ko phir se jeevan dena hoga—bina nafrat ko virasat banaye.",
+      "english": "Lanka ko again se life denot will be—without notfrat ko virasat banotye.",
+      "sourcePage": 953,
+      "englishStatus": "First-pass working translation — review required",
+      "sceneId": null
+    }
+  ]
+}
