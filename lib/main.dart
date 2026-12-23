@@ -1,259 +1,636 @@
+
 import 'dart:async';
 import 'dart:convert';
 import 'dart:io';
+import 'dart:ui' show FontFeature;
+
+import 'package:archive/archive.dart';
+import 'package:audioplayers/audioplayers.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
+import 'package:file_picker/file_picker.dart';
 import 'package:path_provider/path_provider.dart';
 import 'package:record/record.dart';
-import 'package:audioplayers/audioplayers.dart';
-import 'package:shared_preferences/shared_preferences.dart';
-import 'package:archive/archive.dart';
 import 'package:share_plus/share_plus.dart';
-import 'package:uuid/uuid.dart';
+import 'package:shared_preferences/shared_preferences.dart';
 
-void main() => runApp(const RamayanaStudio());
+const ink = Color(0xFF090B11);
+const panel = Color(0xFF131722);
+const panel2 = Color(0xFF1A2130);
+const gold = Color(0xFFD7B16D);
+const muted = Color(0xFF9AA4B5);
 
-const ink = Color(0xFF080B14), panel = Color(0xFF151C2B), gold = Color(0xFFFFC857);
-const muted = Color(0xFF9BA8BC), accent = Color(0xFFEF4655);
-
-class RamayanaStudio extends StatelessWidget {
-  const RamayanaStudio({super.key});
-  @override Widget build(BuildContext context) => MaterialApp(
-    debugShowCheckedModeBanner:false, title:'RAMAYANA VOICE STUDIO',
-    theme: ThemeData.dark().copyWith(scaffoldBackgroundColor:ink,
-      colorScheme: const ColorScheme.dark(primary:gold,secondary:accent,surface:panel),
-      textTheme: ThemeData.dark().textTheme.apply(bodyColor:Colors.white,displayColor:Colors.white),
-      appBarTheme: const AppBarTheme(backgroundColor:ink,elevation:0,centerTitle:false)),
-    home: const SplashPage());
+Future<void> main() async {
+  WidgetsFlutterBinding.ensureInitialized();
+  runApp(const RamayanaVoiceStudio());
 }
 
-class Dialogue {
-  final String id, sceneId, sceneTitle, character, hinglish, english, referenceAudio;
-  Dialogue.fromJson(Map<String,dynamic> j): id=j['id']??'', sceneId=j['sceneId']??'',
-    sceneTitle=j['sceneTitle']??'', character=j['character']??'',
-    hinglish=j['hinglish']??'', english=j['english']??'', referenceAudio=j['referenceAudio']??'';
-}
-class Scene {
-  final String id,title,summary;
-  Scene(this.id,this.title,this.summary);
-}
-class Take {
-  final String path; final int number; bool isFinal;
-  Take(this.path,this.number,{this.isFinal=false});
-  Map<String,dynamic> toJson()=>{'path':path,'number':number,'isFinal':isFinal};
-  Take.fromJson(Map<String,dynamic> j):path=j['path'],number=j['number'],isFinal=j['isFinal']??false;
+class RamayanaVoiceStudio extends StatelessWidget {
+  const RamayanaVoiceStudio({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    return MaterialApp(
+      title: 'RAMAYANA Voice Studio',
+      debugShowCheckedModeBanner: false,
+      theme: ThemeData(
+        brightness: Brightness.dark,
+        scaffoldBackgroundColor: ink,
+        colorScheme: const ColorScheme.dark(
+          primary: gold, secondary: gold, surface: panel,
+        ),
+        fontFamily: 'Roboto',
+        useMaterial3: true,
+        appBarTheme: const AppBarTheme(backgroundColor: ink, elevation: 0),
+        snackBarTheme: const SnackBarThemeData(
+          behavior: SnackBarBehavior.floating,
+          backgroundColor: panel2,
+        ),
+      ),
+      home: const StudioHome(),
+    );
+  }
 }
 
-class Store {
-  static final Store I=Store._(); Store._();
-  final record=AudioRecorder(); final player=AudioPlayer(); final uuid=const Uuid();
-  late Directory root; String actor=''; String character=''; String language='Hinglish';
-  List<Dialogue> dialogues=[]; Map<String,List<Take>> takes={};
-  Future<void> init() async {
-    final docs=await getApplicationDocumentsDirectory();
-    root=Directory('${docs.path}/RamayanaVoiceStudio'); await root.create(recursive:true);
-    final prefs=await SharedPreferences.getInstance();
-    actor=prefs.getString('actor')??''; character=prefs.getString('character')??'';
-    language=prefs.getString('language')??'Hinglish';
-    final raw=await rootFile('takes.json');
-    if(await raw.exists()){
-      final m=jsonDecode(await raw.readAsString()) as Map<String,dynamic>;
-      takes=m.map((k,v)=>MapEntry(k,(v as List).map((e)=>Take.fromJson(e)).toList()));
+class StudioHome extends StatefulWidget {
+  const StudioHome({super.key});
+  @override
+  State<StudioHome> createState() => _StudioHomeState();
+}
+
+class _StudioHomeState extends State<StudioHome> {
+  Map<String, dynamic> catalogue = {};
+  List<dynamic> characters = [];
+  List<dynamic> dialogues = [];
+  List<dynamic> scenes = [];
+  String actor = '';
+  String selectedCharacter = '';
+  String query = '';
+  bool loading = true;
+  bool english = false;
+  final actorController = TextEditingController();
+
+  @override
+  void initState() {
+    super.initState();
+    _load();
+  }
+
+  Future<void> _load() async {
+    final raw = await rootBundle.loadString('assets/data/catalogue.json');
+    catalogue = jsonDecode(raw) as Map<String, dynamic>;
+    characters = catalogue['characters'] as List<dynamic>;
+    dialogues = catalogue['dialogues'] as List<dynamic>;
+    scenes = catalogue['scenes'] as List<dynamic>;
+    final prefs = await SharedPreferences.getInstance();
+    actor = prefs.getString('actor_name') ?? '';
+    selectedCharacter = prefs.getString('selected_character') ?? '';
+    actorController.text = actor;
+    if (selectedCharacter.isEmpty && characters.isNotEmpty) {
+      selectedCharacter = (characters.first as Map)['name'] as String;
     }
-    try {
-      final s=await rootBundle.loadString('assets/data/catalogue.json');
-      final data=jsonDecode(s);
-      dialogues=(data['dialogues'] as List? ?? []).map((e)=>Dialogue.fromJson(e)).toList();
-    } catch (_) {}
+    if (mounted) setState(() => loading = false);
   }
-  Future<File> rootFile(String name) async => File('${root.path}/$name');
-  Future<void> save() async {
-    final f=await rootFile('takes.json');
-    await f.writeAsString(jsonEncode(takes.map((k,v)=>MapEntry(k,v.map((e)=>e.toJson()).toList()))));
-    final p=await SharedPreferences.getInstance();
-    await p.setString('actor',actor); await p.setString('character',character); await p.setString('language',language);
+
+  Future<void> _saveIdentity() async {
+    actor = actorController.text.trim();
+    final prefs = await SharedPreferences.getInstance();
+    await prefs.setString('actor_name', actor);
+    await prefs.setString('selected_character', selectedCharacter);
   }
-  List<String> get characters=>dialogues.map((e)=>e.character).where((e)=>e.isNotEmpty).toSet().toList()..sort();
-  List<Scene> scenesFor(String c){
-    final map=<String,Scene>{};
-    for(final d in dialogues.where((e)=>e.character==c)){
-      map[d.sceneId]=Scene(d.sceneId,d.sceneTitle,'');
+
+  List<dynamic> get visibleDialogues {
+    final needle = query.toLowerCase().trim();
+    return dialogues.where((d) {
+      final m = d as Map<String, dynamic>;
+      if ((m['character'] as String).toLowerCase() != selectedCharacter.toLowerCase()) return false;
+      if (needle.isEmpty) return true;
+      return (m['id'] as String).toLowerCase().contains(needle) ||
+          (m['hinglish'] as String).toLowerCase().contains(needle) ||
+          (m['english'] as String).toLowerCase().contains(needle);
+    }).toList();
+  }
+
+  Future<void> _openActorDialog() async {
+    actorController.text = actor;
+    await showDialog<void>(
+      context: context,
+      builder: (ctx) => AlertDialog(
+        backgroundColor: panel,
+        title: const Text('Actor profile'),
+        content: TextField(
+          controller: actorController,
+          autofocus: true,
+          textCapitalization: TextCapitalization.words,
+          decoration: const InputDecoration(
+            labelText: 'Actor name',
+            hintText: 'Enter your recording name',
+          ),
+        ),
+        actions: [
+          TextButton(onPressed: () => Navigator.pop(ctx), child: const Text('CANCEL')),
+          FilledButton(
+            onPressed: () async {
+              await _saveIdentity();
+              if (ctx.mounted) Navigator.pop(ctx);
+              if (mounted) setState(() {});
+            },
+            child: const Text('SAVE'),
+          ),
+        ],
+      ),
+    );
+  }
+
+  Future<void> _export() async {
+    if (actor.trim().isEmpty) {
+      await _openActorDialog();
+      if (actor.trim().isEmpty) return;
     }
-    return map.values.toList();
+    final dir = await getApplicationDocumentsDirectory();
+    final recordRoot = Directory('${dir.path}/RAMAYANA_VOICE_STUDIO');
+    if (!await recordRoot.exists()) {
+      _toast('No recordings found yet.');
+      return;
+    }
+    final selectedRoot = Directory('${recordRoot.path}/${_safeName(actor)}/${_safeName(selectedCharacter)}');
+    if (!await selectedRoot.exists()) {
+      _toast('No recordings found for $selectedCharacter yet.');
+      return;
+    }
+    final archive = Archive();
+    final files = selectedRoot.listSync(recursive: true).whereType<File>().toList();
+    if (files.isEmpty) {
+      _toast('No recordings found for $selectedCharacter yet.');
+      return;
+    }
+    for (final file in files) {
+      final relative = file.path.substring(selectedRoot.path.length + 1).replaceAll('\\', '/');
+      final bytes = await file.readAsBytes();
+      archive.addFile(ArchiveFile('$actor/$selectedCharacter/$relative', bytes.length, bytes));
+    }
+    final manifest = {
+      'project': 'RAMAYANA: THE LEGACY',
+      'actor': actor,
+      'character': selectedCharacter,
+      'exportedAt': DateTime.now().toIso8601String(),
+      'dialogueCount': dialogues.length,
+      'takePolicy': 'Three take slots per dialogue; missing takes are not fabricated.',
+      'source': 'RAMAYANA_THE_LEGACY_MASTER_BIBLE_NEW.pdf',
+    };
+    final manifestBytes = utf8.encode(const JsonEncoder.withIndent('  ').convert(manifest));
+    archive.addFile(ArchiveFile('$actor/recording_manifest.json', manifestBytes.length, manifestBytes));
+    final zipped = ZipEncoder().encode(archive);
+    if (zipped == null) {
+      _toast('ZIP creation failed.');
+      return;
+    }
+    final safeActor = _safeName(actor);
+    final safeCharacter = _safeName(selectedCharacter);
+    final out = File('${dir.path}/$safeActor.$safeCharacter.zip');
+    await out.writeAsBytes(zipped, flush: true);
+    await Share.shareXFiles(
+      [XFile(out.path)],
+      text: 'RAMAYANA: THE LEGACY voice recordings — $actor / $selectedCharacter',
+      subject: '$safeActor.$safeCharacter',
+    );
   }
-  List<Dialogue> linesFor(String c,String s)=>dialogues.where((e)=>e.character==c&&e.sceneId==s).toList();
-  String key(Dialogue d)=>'${d.character}__${d.sceneId}__${d.id}';
-  List<Take> getTakes(Dialogue d)=>takes[key(d)]??[];
-  Future<void> addTake(Dialogue d,String path) async {
-    final k=key(d); final list=takes.putIfAbsent(k,()=>[]);
-    list.add(Take(path,list.length+1)); await save();
+
+  String _safeName(String value) => value.trim().replaceAll(RegExp(r'[^A-Za-z0-9_-]+'), '_');
+
+  void _toast(String message) {
+    if (!mounted) return;
+    ScaffoldMessenger.of(context).showSnackBar(SnackBar(content: Text(message)));
   }
-  Future<void> removeTake(Dialogue d,Take t) async {
-    try{await File(t.path).delete();}catch(_){}
-    takes[key(d)]?.remove(t); final l=takes[key(d)]??[];
-    for(var i=0;i<l.length;i++){l[i].isFinal=l[i].isFinal&&i<l.length;}
-    await save();
+
+  @override
+  void dispose() {
+    actorController.dispose();
+    super.dispose();
   }
-  Future<void> setFinal(Dialogue d,Take t) async {
-    for(final x in getTakes(d)){x.isFinal=identical(x,t);}
-    await save();
+
+  @override
+  Widget build(BuildContext context) {
+    if (loading) {
+      return const Scaffold(body: Center(child: CircularProgressIndicator(color: gold)));
+    }
+    return Scaffold(
+      appBar: AppBar(
+        titleSpacing: 20,
+        title: const Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+          Text('RAMAYANA', style: TextStyle(letterSpacing: 2.5, fontWeight: FontWeight.w800, fontSize: 16)),
+          Text('VOICE STUDIO  /  OFFLINE', style: TextStyle(color: muted, fontSize: 9, letterSpacing: 2)),
+        ]),
+        actions: [
+          IconButton(tooltip: 'Actor profile', onPressed: _openActorDialog, icon: const Icon(Icons.person_outline)),
+          IconButton(tooltip: 'Export recordings', onPressed: _export, icon: const Icon(Icons.archive_outlined)),
+          const SizedBox(width: 8),
+        ],
+      ),
+      body: SafeArea(
+        child: Column(children: [
+          Padding(
+            padding: const EdgeInsets.fromLTRB(18, 8, 18, 14),
+            child: Container(
+              width: double.infinity,
+              padding: const EdgeInsets.all(18),
+              decoration: BoxDecoration(
+                borderRadius: BorderRadius.circular(20),
+                gradient: const LinearGradient(
+                  begin: Alignment.topLeft, end: Alignment.bottomRight,
+                  colors: [Color(0xFF202A3B), Color(0xFF111722)],
+                ),
+                border: Border.all(color: gold.withOpacity(.35)),
+              ),
+              child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                const Text('RECORDING SESSION', style: TextStyle(color: gold, letterSpacing: 2, fontSize: 10, fontWeight: FontWeight.w700)),
+                const SizedBox(height: 8),
+                Text(actor.isEmpty ? 'Set your actor profile' : actor,
+                  style: const TextStyle(fontSize: 23, fontWeight: FontWeight.w700)),
+                const SizedBox(height: 4),
+                Text('${dialogues.length} dialogue lines  •  ${characters.length} characters  •  ${scenes.length} scenes',
+                  style: const TextStyle(color: muted, fontSize: 12)),
+                const SizedBox(height: 14),
+                Row(children: [
+                  Expanded(child: OutlinedButton.icon(
+                    onPressed: _openActorDialog,
+                    icon: const Icon(Icons.badge_outlined, size: 16),
+                    label: Text(actor.isEmpty ? 'SET ACTOR' : 'EDIT ACTOR'),
+                  )),
+                  const SizedBox(width: 10),
+                  Expanded(child: FilledButton.icon(
+                    onPressed: _export,
+                    icon: const Icon(Icons.ios_share, size: 16),
+                    label: const Text('EXPORT ZIP'),
+                  )),
+                ]),
+              ]),
+            ),
+          ),
+          Padding(
+            padding: const EdgeInsets.symmetric(horizontal: 18),
+            child: Row(children: [
+              const Text('CHARACTER', style: TextStyle(color: muted, fontSize: 10, letterSpacing: 2, fontWeight: FontWeight.w700)),
+              const Spacer(),
+              Text('${visibleDialogues.length} LINES', style: const TextStyle(color: gold, fontSize: 10, letterSpacing: 1.5)),
+            ]),
+          ),
+          const SizedBox(height: 8),
+          SizedBox(
+            height: 54,
+            child: ListView.separated(
+              padding: const EdgeInsets.symmetric(horizontal: 18),
+              scrollDirection: Axis.horizontal,
+              itemCount: characters.length,
+              separatorBuilder: (_, __) => const SizedBox(width: 8),
+              itemBuilder: (ctx, i) {
+                final name = (characters[i] as Map)['name'] as String;
+                final active = name == selectedCharacter;
+                return ChoiceChip(
+                  label: Text(name.toUpperCase(), style: TextStyle(fontSize: 10, letterSpacing: .7,
+                    color: active ? ink : Colors.white70, fontWeight: FontWeight.w700)),
+                  selected: active,
+                  onSelected: (_) async {
+                    setState(() => selectedCharacter = name);
+                    await _saveIdentity();
+                  },
+                  selectedColor: gold,
+                  backgroundColor: panel,
+                  side: BorderSide(color: active ? gold : Colors.white12),
+                  showCheckmark: false,
+                );
+              },
+            ),
+          ),
+          Padding(
+            padding: const EdgeInsets.fromLTRB(18, 8, 18, 10),
+            child: TextField(
+              onChanged: (v) => setState(() => query = v),
+              decoration: InputDecoration(
+                hintText: 'Search dialogue or ID…',
+                prefixIcon: const Icon(Icons.search, size: 19),
+                filled: true, fillColor: panel,
+                contentPadding: EdgeInsets.zero,
+                border: OutlineInputBorder(borderRadius: BorderRadius.circular(13), borderSide: BorderSide.none),
+              ),
+            ),
+          ),
+          Expanded(
+            child: visibleDialogues.isEmpty
+              ? const Center(child: Text('No dialogue lines found.', style: TextStyle(color: muted)))
+              : ListView.separated(
+                  padding: const EdgeInsets.fromLTRB(18, 2, 18, 22),
+                  itemCount: visibleDialogues.length,
+                  separatorBuilder: (_, __) => const SizedBox(height: 9),
+                  itemBuilder: (ctx, i) {
+                    final d = visibleDialogues[i] as Map<String, dynamic>;
+                    return DialogueCard(
+                      dialogue: d,
+                      onTap: () => Navigator.push(context, MaterialPageRoute(
+                        builder: (_) => RecordingPage(dialogue: d, actor: actor),
+                      )),
+                    );
+                  },
+                ),
+          ),
+          Container(
+            padding: const EdgeInsets.fromLTRB(18, 8, 18, 10),
+            decoration: const BoxDecoration(border: Border(top: BorderSide(color: Colors.white10))),
+            child: const Row(children: [
+              Icon(Icons.offline_bolt_outlined, color: gold, size: 15),
+              SizedBox(width: 7),
+              Expanded(child: Text('All recording and catalogue data stays on this device.',
+                style: TextStyle(color: muted, fontSize: 10))),
+              Text('CSS', style: TextStyle(color: gold, fontWeight: FontWeight.w800, letterSpacing: 2)),
+            ]),
+          ),
+        ]),
+      ),
+    );
   }
 }
 
-Future<void> click() async { SystemSound.play(SystemSoundType.click); HapticFeedback.selectionClick(); }
-Widget glass({required Widget child, EdgeInsets padding=const EdgeInsets.all(16), double radius=20}) =>
-  Container(padding:padding,decoration:BoxDecoration(
-    color:panel.withOpacity(.78), borderRadius:BorderRadius.circular(radius),
-    border:Border.all(color:Colors.white.withOpacity(.09)),
-    boxShadow:[BoxShadow(color:Colors.black.withOpacity(.28),blurRadius:22,offset:const Offset(0,10))]),child:child);
-Widget actionButton(String text,VoidCallback onTap,{IconData? icon,bool primary=false})=>ElevatedButton.icon(
-  onPressed:() {click();onTap();}, icon:Icon(icon??Icons.arrow_forward_rounded,size:18),
-  label:Text(text), style:ElevatedButton.styleFrom(
-    backgroundColor:primary?gold:panel,foregroundColor:primary?ink:Colors.white,
-    padding:const EdgeInsets.symmetric(horizontal:18,vertical:15),
-    shape:RoundedRectangleBorder(borderRadius:BorderRadius.circular(14))));
+class DialogueCard extends StatelessWidget {
+  final Map<String, dynamic> dialogue;
+  final VoidCallback onTap;
+  const DialogueCard({super.key, required this.dialogue, required this.onTap});
 
-class SplashPage extends StatefulWidget { const SplashPage({super.key}); @override State<SplashPage> createState()=>_SplashPageState(); }
-class _SplashPageState extends State<SplashPage> {
- @override void initState(){super.initState(); _go();}
- Future<void> _go() async {await Store.I.init(); await Future.delayed(const Duration(milliseconds:1100)); if(!mounted)return;
- Navigator.pushReplacement(context,MaterialPageRoute(builder:(_)=>Store.I.actor.isEmpty?const ActorPage():Store.I.character.isEmpty?const CharacterPage():const HomePage()));}
- @override Widget build(BuildContext c)=>Scaffold(body:Container(decoration:const BoxDecoration(gradient:LinearGradient(begin:Alignment.topLeft,end:Alignment.bottomRight,colors:[Color(0xFF20283A),ink,Color(0xFF111827)])),child:Center(child:Column(mainAxisSize:MainAxisSize.min,children:[
-  Container(width:92,height:92,decoration:BoxDecoration(color:gold.withOpacity(.12),borderRadius:BorderRadius.circular(28),border:Border.all(color:gold.withOpacity(.55))),child:const Icon(Icons.graphic_eq_rounded,color:gold,size:48)),
-  const SizedBox(height:24),const Text('RAMAYANA',style:TextStyle(fontSize:28,fontWeight:FontWeight.w800,letterSpacing:5)),
-  const Text('VOICE STUDIO',style:TextStyle(color:gold,letterSpacing:4,fontWeight:FontWeight.w600)),
-  const SizedBox(height:34),const SizedBox(width:90,child:LinearProgressIndicator(color:gold,backgroundColor:panel))
- ]))));
-}
-
-class ActorPage extends StatefulWidget {const ActorPage({super.key}); @override State<ActorPage> createState()=>_ActorPageState();}
-class _ActorPageState extends State<ActorPage>{
- final ctrl=TextEditingController(text:Store.I.actor);
- @override Widget build(BuildContext c)=>Scaffold(body:SafeArea(child:Padding(padding:const EdgeInsets.all(24),child:Column(crossAxisAlignment:CrossAxisAlignment.start,children:[
- const Spacer(),const Text('WELCOME, VOICE ARTIST',style:TextStyle(color:gold,letterSpacing:2,fontWeight:FontWeight.bold)),
- const SizedBox(height:12),const Text('Your voice brings the epic to life.',style:TextStyle(fontSize:27,fontWeight:FontWeight.bold)),
- const SizedBox(height:12),const Text('Enter your actor name. Your recordings will be saved locally under this name.',style:TextStyle(color:muted)),
- const SizedBox(height:28),glass(child:TextField(controller:ctrl,decoration:const InputDecoration(border:InputBorder.none,labelText:'Actor name',hintText:'Enter full name'))),
- const Spacer(),SizedBox(width:double.infinity,child:actionButton('CONTINUE',() async {final n=ctrl.text.trim();if(n.isEmpty)return;Store.I.actor=n;await Store.I.save();if(!mounted)return;Navigator.pushReplacement(c,MaterialPageRoute(builder:(_)=>const CharacterPage()));},icon:Icons.arrow_forward,primary:true))
- ]))));
-}
-
-class CharacterPage extends StatelessWidget {const CharacterPage({super.key}); @override Widget build(BuildContext c){
- final chars=Store.I.characters;
- return Scaffold(appBar:AppBar(title:const Text('SELECT CHARACTER')),body:Padding(padding:const EdgeInsets.all(20),child:Column(crossAxisAlignment:CrossAxisAlignment.start,children:[
- const Text('Choose your role',style:TextStyle(fontSize:26,fontWeight:FontWeight.bold)),const SizedBox(height:8),
- const Text('Only scenes assigned to this character will appear.',style:TextStyle(color:muted)),const SizedBox(height:22),
- Expanded(child:chars.isEmpty?glass(child:Column(mainAxisSize:MainAxisSize.min,children:[
- const Icon(Icons.menu_book_rounded,color:gold,size:42),const SizedBox(height:12),
- const Text('Script catalogue not installed',style:TextStyle(fontWeight:FontWeight.bold,fontSize:18)),
- const SizedBox(height:8),const Text('The approved Story Bible dialogue catalogue must be added to assets/data/catalogue.json. The app will automatically show its character and scene list.',textAlign:TextAlign.center,style:TextStyle(color:muted)),
- ])):ListView.separated(itemCount:chars.length,separatorBuilder:(_,__)=>const SizedBox(height:10),itemBuilder:(_,i)=>glass(child:ListTile(
- leading:CircleAvatar(backgroundColor:gold.withOpacity(.15),child:const Icon(Icons.person,color:gold)),
- title:Text(chars[i],style:const TextStyle(fontWeight:FontWeight.bold)),subtitle:Text('${Store.I.scenesFor(chars[i]).length} scenes',style:const TextStyle(color:muted)),
- trailing:const Icon(Icons.chevron_right,color:gold),onTap:() async {click();Store.I.character=chars[i];await Store.I.save();if(c.mounted)Navigator.pushReplacement(c,MaterialPageRoute(builder:(_)=>const HomePage()));}
- )))),
- if(chars.isEmpty) Padding(padding:const EdgeInsets.only(top:14),child:actionButton('BACK TO ACTOR',()=>Navigator.pop(c),icon:Icons.arrow_back))
- ])));
-}}
-
-class HomePage extends StatelessWidget {const HomePage({super.key}); @override Widget build(BuildContext c){
- final scenes=Store.I.scenesFor(Store.I.character);
- return Scaffold(appBar:AppBar(title:const Text('VOICE STUDIO'),actions:[IconButton(onPressed:()async{click();Store.I.character='';await Store.I.save();if(c.mounted)Navigator.pushReplacement(c,MaterialPageRoute(builder:(_)=>const CharacterPage()));},icon:const Icon(Icons.switch_account))]),
- body:Padding(padding:const EdgeInsets.all(20),child:Column(crossAxisAlignment:CrossAxisAlignment.start,children:[
- glass(child:Row(children:[const CircleAvatar(radius:27,backgroundColor:Color(0x33FFC857),child:Icon(Icons.person,color:gold,size:30)),const SizedBox(width:14),Expanded(child:Column(crossAxisAlignment:CrossAxisAlignment.start,children:[Text(Store.I.actor,style:const TextStyle(fontWeight:FontWeight.bold,fontSize:18)),Text('Character • ${Store.I.character}',style:const TextStyle(color:gold))]))])),
- const SizedBox(height:22),const Text('YOUR SCENES',style:TextStyle(color:gold,letterSpacing:2,fontWeight:FontWeight.bold)),const SizedBox(height:8),
- Expanded(child:scenes.isEmpty?Center(child:glass(child:const Text('No scenes are assigned to this character yet. Add the approved dialogue catalogue to load scenes.',textAlign:TextAlign.center,style:TextStyle(color:muted)))):ListView.separated(itemCount:scenes.length,separatorBuilder:(_,__)=>const SizedBox(height:10),itemBuilder:(_,i)=>glass(child:ListTile(
- leading:Container(width:42,height:42,alignment:Alignment.center,decoration:BoxDecoration(color:gold.withOpacity(.12),borderRadius:BorderRadius.circular(12)),child:Text('${i+1}'.padLeft(2,'0'),style:const TextStyle(color:gold,fontWeight:FontWeight.bold))),
- title:Text(scenes[i].title,style:const TextStyle(fontWeight:FontWeight.bold)),subtitle:Text(scenes[i].id,style:const TextStyle(color:muted)),trailing:const Icon(Icons.play_circle_outline,color:gold),
- onTap:(){click();Navigator.push(c,MaterialPageRoute(builder:(_)=>ScenePage(scene:scenes[i])));}
- )))),
- SizedBox(width:double.infinity,child:actionButton('EXPORT MY RECORDINGS',()=>exportAll(c),icon:Icons.archive_outlined))
- ])));
-}}
-
-class ScenePage extends StatelessWidget {final Scene scene;const ScenePage({super.key,required this.scene});@override Widget build(BuildContext c){
- final lines=Store.I.linesFor(Store.I.character,scene.id);
- return Scaffold(appBar:AppBar(title:Text(scene.title)),body:Padding(padding:const EdgeInsets.all(20),child:lines.isEmpty?const Center(child:Text('No dialogue entries in this scene.',style:TextStyle(color:muted))):ListView.separated(itemCount:lines.length,separatorBuilder:(_,__)=>const SizedBox(height:10),itemBuilder:(_,i){
- final d=lines[i];final count=Store.I.getTakes(d).length;
- return glass(child:ListTile(title:Text('Dialogue ${d.id}',style:const TextStyle(color:gold,fontWeight:FontWeight.bold)),subtitle:Text('${d.character} • $count / 3 takes',style:const TextStyle(color:muted)),trailing:const Icon(Icons.chevron_right,color:gold),onTap:(){click();Navigator.push(c,MaterialPageRoute(builder:(_)=>StudioPage(dialogue:d)));}));
- })));
-}}
-
-class StudioPage extends StatefulWidget {final Dialogue dialogue;const StudioPage({super.key,required this.dialogue});@override State<StudioPage> createState()=>_StudioPageState();}
-class _StudioPageState extends State<StudioPage>{
- bool recording=false; String? currentPath; bool busy=false;
- Future<void> reference() async {
-  final p=widget.dialogue.referenceAudio;
-  if(p.isEmpty){_msg('No approved reference audio is linked to this dialogue.');return;}
-  try{await Store.I.player.stop();await Store.I.player.play(DeviceFileSource(p));}catch(_){_msg('Reference audio file is missing.');}
- }
- Future<void> start() async {
-  if(Store.I.getTakes(widget.dialogue).length>=3){_msg('Maximum 3 takes reached. Delete a take to record again.');return;}
-  if(!await Store.I.record.hasPermission()){_msg('Microphone permission is required.');return;}
-  final dir=Directory('${Store.I.root.path}/working');await dir.create(recursive:true);
-  currentPath='${dir.path}/${Store.I.uuid.v4()}.m4a';
-  await Store.I.record.start(const RecordConfig(encoder:AudioEncoder.aacLc,bitRate:128000,sampleRate:44100),path:currentPath!);
-  setState(()=>recording=true);
- }
- Future<void> stop() async {
-  final p=await Store.I.record.stop();setState(()=>recording=false);
-  if(p!=null){await Store.I.addTake(widget.dialogue,p);setState((){});_msg('Take saved. Listen back and mark your final take.');}
- }
- void _msg(String s)=>ScaffoldMessenger.of(context).showSnackBar(SnackBar(content:Text(s),behavior:SnackBarBehavior.floating));
- Future<void> play(String p) async {try{await Store.I.player.stop();await Store.I.player.play(DeviceFileSource(p));}catch(_){_msg('Could not play this recording.');}}
- @override Widget build(BuildContext c){
- final d=widget.dialogue;final takes=Store.I.getTakes(d);final text=Store.I.language=='English'?d.english:d.hinglish;
- return Scaffold(appBar:AppBar(title:const Text('DIALOGUE STUDIO'),actions:[PopupMenuButton<String>(initialValue:Store.I.language,onSelected:(v)async{Store.I.language=v;await Store.I.save();setState((){});},itemBuilder:(_)=>const [PopupMenuItem(value:'Hinglish',child:Text('Hinglish')),PopupMenuItem(value:'English',child:Text('English'))])]),
- body:ListView(padding:const EdgeInsets.all(20),children:[
- Text('${d.sceneTitle}  •  ${d.id}',style:const TextStyle(color:gold,fontWeight:FontWeight.bold)),const SizedBox(height:12),
- glass(child:Column(crossAxisAlignment:CrossAxisAlignment.start,children:[
- const Text('YOUR LINE',style:TextStyle(color:gold,letterSpacing:2,fontSize:12,fontWeight:FontWeight.bold)),const SizedBox(height:12),
- Text(text.isEmpty?'Dialogue text has not been added to the approved script catalogue.':text,style:const TextStyle(fontSize:21,height:1.5,fontWeight:FontWeight.w500)),
- const SizedBox(height:18),actionButton('PLAY REFERENCE',reference,icon:Icons.volume_up)
- ])),
- const SizedBox(height:18),glass(child:Column(children:[
- Row(children:[const Expanded(child:Text('RECORDING TAKES',style:TextStyle(color:gold,letterSpacing:1,fontWeight:FontWeight.bold))),Text('${takes.length}/3',style:const TextStyle(color:muted))]),
- const SizedBox(height:16),Center(child:Container(width:88,height:88,decoration:BoxDecoration(shape:BoxShape.circle,color:recording?accent.withOpacity(.18):gold.withOpacity(.12),border:Border.all(color:recording?accent:gold,width:2)),child:Icon(recording?Icons.stop_rounded:Icons.mic_rounded,size:40,color:recording?accent:gold))),
- const SizedBox(height:14),Center(child:actionButton(recording?'STOP & SAVE TAKE':'START RECORDING',recording?stop:start,icon:recording?Icons.stop:Icons.mic,primary:true)),
- const SizedBox(height:8),const Text('Up to three takes per dialogue. All takes remain on this device.',style:TextStyle(color:muted,fontSize:12),textAlign:TextAlign.center)
- ])),
- const SizedBox(height:18),const Text('REVIEW & SELECT FINAL',style:TextStyle(color:gold,letterSpacing:1,fontWeight:FontWeight.bold)),const SizedBox(height:10),
- if(takes.isEmpty)glass(child:const Text('Your recorded takes will appear here. Play each take before selecting the final version.',style:TextStyle(color:muted)))
- else ...takes.map((t)=>Padding(padding:const EdgeInsets.only(bottom:9),child:glass(child:Row(children:[
- IconButton(onPressed:()=>play(t.path),icon:const Icon(Icons.play_circle_fill,color:gold,size:30)),
- Expanded(child:Column(crossAxisAlignment:CrossAxisAlignment.start,children:[Text('Take ${t.number}',style:const TextStyle(fontWeight:FontWeight.bold)),Text(t.isFinal?'FINAL TAKE':'Recorded locally',style:const TextStyle(color:muted,fontSize:12))])),
- if(t.isFinal)const Icon(Icons.verified,color:gold) else TextButton(onPressed:()async{await Store.I.setFinal(d,t);setState((){});},child:const Text('SELECT FINAL')),
- IconButton(onPressed:()async{await Store.I.removeTake(d,t);setState((){});},icon:const Icon(Icons.delete_outline,color:accent))
- ])))),
- const SizedBox(height:8),actionButton('EXPORT CHARACTER RECORDINGS',()=>exportAll(c),icon:Icons.archive)
- ]));
- }
-}
-
-Future<void> exportAll(BuildContext context) async {
- final s=Store.I;
- if(s.takes.isEmpty){ScaffoldMessenger.of(context).showSnackBar(const SnackBar(content:Text('No recordings to export yet.')));return;}
- try{
-  final archive=Archive();final manifest=<String,dynamic>{'project':'RAMAYANA: THE LEGACY','actor':s.actor,'character':s.character,'exportedAt':DateTime.now().toIso8601String(),'recordings':[]};
-  for(final entry in s.takes.entries){
-   final parts=entry.key.split('__');final character=parts[0],scene=parts.length>1?parts[1]:'Scene',dialogue=parts.length>2?parts[2]:'Dialogue';
-   if(s.character.isNotEmpty && character!=s.character)continue;
-   final list=entry.value;
-   for(final t in list){
-    final file=File(t.path);if(!await file.exists())continue;
-    final bytes=await file.readAsBytes();
-    final folder='${safe(s.actor)}/${safe(character)}/${safe(scene)}/${safe(dialogue)}/';
-    final name='Take_${t.number}${t.isFinal?'_FINAL':''}.m4a';
-    archive.addFile(ArchiveFile('$folder$name',bytes.length,bytes));
-    (manifest['recordings'] as List).add({'character':character,'scene':scene,'dialogue':dialogue,'take':t.number,'final':t.isFinal,'file':'$folder$name'});
-   }
+  @override
+  Widget build(BuildContext context) {
+    return InkWell(
+      onTap: onTap,
+      borderRadius: BorderRadius.circular(15),
+      child: Container(
+        padding: const EdgeInsets.all(15),
+        decoration: BoxDecoration(
+          color: panel, borderRadius: BorderRadius.circular(15),
+          border: Border.all(color: Colors.white.withOpacity(.06)),
+        ),
+        child: Row(children: [
+          Container(
+            width: 42, height: 42,
+            decoration: BoxDecoration(color: gold.withOpacity(.12), borderRadius: BorderRadius.circular(12)),
+            child: const Icon(Icons.graphic_eq, color: gold, size: 20),
+          ),
+          const SizedBox(width: 12),
+          Expanded(child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+            Text(dialogue['id'] as String, style: const TextStyle(color: gold, fontSize: 10, letterSpacing: 1.2, fontWeight: FontWeight.w700)),
+            const SizedBox(height: 5),
+            Text(dialogue['hinglish'] as String, maxLines: 2, overflow: TextOverflow.ellipsis,
+              style: const TextStyle(fontSize: 13, height: 1.35, color: Colors.white)),
+          ])),
+          const Icon(Icons.chevron_right, color: muted),
+        ]),
+      ),
+    );
   }
-  final m=jsonEncode(manifest);archive.addFile(ArchiveFile('EXPORT_MANIFEST.json',utf8.encode(m).length,utf8.encode(m)));
-  final zip=ZipEncoder().encode(archive);if(zip==null)throw Exception('ZIP encoding failed');
-  final dir=await getTemporaryDirectory();
-  final filename='${safe(s.actor)}_${safe(s.character.isEmpty?'All_Characters':s.character)}_Ramayana_Recordings.zip';
-  final out=File('${dir.path}/$filename');await out.writeAsBytes(zip,flush:true);
-  await Share.shareXFiles([XFile(out.path,mimeType:'application/zip')],text:'${s.actor} • ${s.character} • Ramayana Voice Recordings');
- }catch(e){ScaffoldMessenger.of(context).showSnackBar(SnackBar(content:Text('Export failed: $e')));}
 }
-String safe(String s)=>s.replaceAll(RegExp(r'[^A-Za-z0-9_-]+'),'_').replaceAll(RegExp('_+'),'_').replaceAll(RegExp(r'^_|_$'),'');
+
+class RecordingPage extends StatefulWidget {
+  final Map<String, dynamic> dialogue;
+  const RecordingPage({super.key, required this.dialogue, required this.actor});
+  @override
+  State<RecordingPage> createState() => _RecordingPageState();
+}
+
+class _RecordingPageState extends State<RecordingPage> {
+  final AudioRecorder recorder = AudioRecorder();
+  final AudioPlayer player = AudioPlayer();
+  bool recording = false;
+  bool english = false;
+  int seconds = 0;
+  Timer? ticker;
+  String? referencePath;
+  String? activeTake;
+  final Map<int, String?> takePaths = {1: null, 2: null, 3: null};
+
+  String get id => widget.dialogue['id'] as String;
+  String get character => widget.dialogue['character'] as String;
+  String get line => english
+      ? widget.dialogue['english'] as String
+      : widget.dialogue['hinglish'] as String;
+
+  @override
+  void initState() {
+    super.initState();
+    _loadFiles();
+  }
+
+  Future<void> _loadFiles() async {
+    final docs = await getApplicationDocumentsDirectory();
+    final base = Directory('${docs.path}/RAMAYANA_VOICE_STUDIO/${_safe(widget.actor)}/${_safe(character)}/Character_Dialogue_Bank/$id');
+    final refDir = Directory('${docs.path}/RAMAYANA_VOICE_STUDIO/reference_audio');
+    for (var n = 1; n <= 3; n++) {
+      final f = File('${base.path}/take_0$n.m4a');
+      if (await f.exists()) takePaths[n] = f.path;
+    }
+    for (final ext in ['m4a', 'mp3', 'wav', 'aac']) {
+      final f = File('${refDir.path}/$id.$ext');
+      if (await f.exists()) { referencePath = f.path; break; }
+    }
+    if (mounted) setState(() {});
+  }
+
+  String _safe(String s) => s.trim().replaceAll(RegExp(r'[^A-Za-z0-9_-]+'), '_');
+
+  Future<void> _importReference() async {
+    final result = await FilePicker.platform.pickFiles(
+      type: FileType.audio,
+      allowMultiple: false,
+      withData: true,
+    );
+    if (result == null || result.files.isEmpty) return;
+    final picked = result.files.single;
+    final ext = (picked.extension ?? '').toLowerCase();
+    if (!['m4a', 'mp3', 'wav', 'aac'].contains(ext)) {
+      _toast('Use an M4A, MP3, WAV or AAC audio file.');
+      return;
+    }
+    final docs = await getApplicationDocumentsDirectory();
+    final folder = Directory('${docs.path}/RAMAYANA_VOICE_STUDIO/reference_audio');
+    await folder.create(recursive: true);
+    final target = File('${folder.path}/$id.$ext');
+    if (picked.path != null) {
+      await File(picked.path!).copy(target.path);
+    } else if (picked.bytes != null) {
+      await target.writeAsBytes(picked.bytes!, flush: true);
+    } else {
+      _toast('Could not read the selected audio file.');
+      return;
+    }
+    setState(() => referencePath = target.path);
+    _toast('Reference audio added for $id.');
+  }
+
+  Future<void> _playReference() async {
+    if (referencePath == null) {
+      await _importReference();
+      return;
+    }
+    await player.stop();
+    await player.play(DeviceFileSource(referencePath!));
+  }
+
+  Future<void> _playTake(int n) async {
+    final path = takePaths[n];
+    if (path == null) return;
+    await player.stop();
+    await player.play(DeviceFileSource(path));
+  }
+
+  Future<void> _start(int n) async {
+    if (widget.actor.trim().isEmpty) {
+      _toast('Set the actor name on the home screen first.');
+      return;
+    }
+    final allowed = await recorder.hasPermission();
+    if (!allowed) {
+      _toast('Microphone permission is required to record.');
+      return;
+    }
+    final docs = await getApplicationDocumentsDirectory();
+    final dir = Directory('${docs.path}/RAMAYANA_VOICE_STUDIO/${_safe(widget.actor)}/${_safe(character)}/Character_Dialogue_Bank/$id');
+    await dir.create(recursive: true);
+    final path = '${dir.path}/take_0$n.m4a';
+    await player.stop();
+    await recorder.start(
+      const RecordConfig(
+        encoder: AudioEncoder.aacLc,
+        bitRate: 128000,
+        sampleRate: 44100,
+        numChannels: 1,
+      ),
+      path: path,
+    );
+    activeTake = path;
+    seconds = 0;
+    ticker?.cancel();
+    ticker = Timer.periodic(const Duration(seconds: 1), (_) {
+      if (mounted) setState(() => seconds++);
+    });
+    setState(() { recording = true; });
+    HapticFeedback.mediumImpact();
+  }
+
+  Future<void> _stop() async {
+    final path = await recorder.stop();
+    ticker?.cancel();
+    if (activeTake != null && path != null) {
+      final n = int.parse(activeTake!.split('take_0').last.split('.').first);
+      takePaths[n] = path;
+    }
+    setState(() { recording = false; activeTake = null; });
+    HapticFeedback.lightImpact();
+    _toast('Take saved on this device.');
+  }
+
+  void _toast(String message) {
+    if (!mounted) return;
+    ScaffoldMessenger.of(context).showSnackBar(SnackBar(content: Text(message)));
+  }
+
+  @override
+  void dispose() {
+    ticker?.cancel();
+    recorder.dispose();
+    player.dispose();
+    super.dispose();
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold(
+      appBar: AppBar(
+        leading: const BackButton(),
+        title: Text(id, style: const TextStyle(letterSpacing: 1.4, fontSize: 13, fontWeight: FontWeight.w700)),
+        actions: const [Padding(padding: EdgeInsets.only(right: 18), child: Center(child: Text('3 TAKES', style: TextStyle(color: gold, fontSize: 10, letterSpacing: 1.5))))],
+      ),
+      body: SafeArea(
+        child: ListView(
+          padding: const EdgeInsets.fromLTRB(20, 8, 20, 28),
+          children: [
+            Text(character.toUpperCase(), style: const TextStyle(color: gold, fontSize: 11, letterSpacing: 2, fontWeight: FontWeight.w700)),
+            const SizedBox(height: 8),
+            const Text('Dialogue recording', style: TextStyle(fontSize: 27, fontWeight: FontWeight.w700)),
+            const SizedBox(height: 18),
+            Container(
+              padding: const EdgeInsets.all(19),
+              decoration: BoxDecoration(color: panel, borderRadius: BorderRadius.circular(18), border: Border.all(color: Colors.white10)),
+              child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                Row(children: [
+                  const Text('SCRIPT', style: TextStyle(color: muted, fontSize: 10, letterSpacing: 2, fontWeight: FontWeight.w700)),
+                  const Spacer(),
+                  SegmentedButton<bool>(
+                    segments: const [
+                      ButtonSegment(value: false, label: Text('HINGLISH')),
+                      ButtonSegment(value: true, label: Text('ENGLISH')),
+                    ],
+                    selected: {english},
+                    onSelectionChanged: (s) => setState(() => english = s.first),
+                    showSelectedIcon: false,
+                    style: const ButtonStyle(textStyle: WidgetStatePropertyAll(TextStyle(fontSize: 9))),
+                  ),
+                ]),
+                const SizedBox(height: 18),
+                Text(line, style: const TextStyle(fontSize: 19, height: 1.55, fontWeight: FontWeight.w500)),
+                if (english) ...[
+                  const SizedBox(height: 13),
+                  const Text('FIRST-PASS WORKING TRANSLATION · EDITOR REVIEW REQUIRED',
+                    style: TextStyle(color: gold, fontSize: 9, letterSpacing: 1.1, height: 1.4)),
+                ],
+                const SizedBox(height: 16),
+                OutlinedButton.icon(
+                  onPressed: _playReference,
+                  icon: Icon(referencePath == null ? Icons.add_circle_outline : Icons.play_arrow),
+                  label: Text(referencePath == null ? 'ADD REFERENCE AUDIO' : 'PLAY REFERENCE AUDIO'),
+                ),
+              ]),
+            ),
+            const SizedBox(height: 22),
+            Row(children: [
+              const Text('RECORDING TAKES', style: TextStyle(color: muted, fontSize: 10, letterSpacing: 2, fontWeight: FontWeight.w700)),
+              const Spacer(),
+              if (recording) Text('00:${seconds.toString().padLeft(2, '0')}', style: const TextStyle(color: gold, fontFeatures: [FontFeature.tabularFigures()])),
+            ]),
+            const SizedBox(height: 10),
+            ...[1, 2, 3].map((n) => Container(
+              margin: const EdgeInsets.only(bottom: 9),
+              padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 12),
+              decoration: BoxDecoration(color: panel, borderRadius: BorderRadius.circular(14), border: Border.all(color: Colors.white10)),
+              child: Row(children: [
+                Container(width: 34, height: 34, alignment: Alignment.center,
+                  decoration: BoxDecoration(color: gold.withOpacity(.12), borderRadius: BorderRadius.circular(10)),
+                  child: Text('$n', style: const TextStyle(color: gold, fontWeight: FontWeight.w800))),
+                const SizedBox(width: 12),
+                Expanded(child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                  Text('TAKE 0$n', style: const TextStyle(fontWeight: FontWeight.w700, fontSize: 12)),
+                  Text(takePaths[n] == null ? 'Not recorded' : 'Saved on device',
+                    style: const TextStyle(color: muted, fontSize: 10)),
+                ])),
+                if (takePaths[n] != null)
+                  IconButton(onPressed: () => _playTake(n), icon: const Icon(Icons.play_circle_outline, color: gold)),
+                if (recording && activeTake?.endsWith('take_0$n.m4a') == true)
+                  IconButton.filled(onPressed: _stop, icon: const Icon(Icons.stop, size: 18))
+                else
+                  IconButton(
+                    tooltip: takePaths[n] == null ? 'Record take' : 'Re-record this take',
+                    onPressed: recording ? null : () => _start(n),
+                    icon: Icon(takePaths[n] == null ? Icons.mic_none : Icons.refresh, color: gold),
+                  ),
+              ]),
+            )),
+            const SizedBox(height: 12),
+            Container(
+              padding: const EdgeInsets.all(14),
+              decoration: BoxDecoration(color: gold.withOpacity(.08), borderRadius: BorderRadius.circular(13)),
+              child: const Text(
+                'Each dialogue has exactly three take slots. Re-recording a slot replaces only that take. Files remain private in app storage until you export a ZIP.',
+                style: TextStyle(color: Colors.white70, fontSize: 11, height: 1.5),
+              ),
+            ),
+          ],
+        ),
+      ),
+    );
+  }
+}

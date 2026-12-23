@@ -1,0 +1,6 @@
+RAMAYANA: THE LEGACY — Voice Studio
+Copyright (c) Creator Space Studio.
+
+This source package is supplied for the project's internal production workflow.
+Dialogue content is derived from the user-provided RAMAYANA_THE_LEGACY_MASTER_BIBLE_NEW.pdf.
+Do not redistribute the story/dialogue catalogue or recordings outside the authorised project team.
